@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endurance"
+version = "0.0.1"
+description = "Agentic security, performance and cost optimization for software systems."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2",
+    "networkx",
+    "pyyaml",
+    "typer",
+    "rich",
+    "fastapi",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[project.scripts]
+endurance = "endurance.cli.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["endurance"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
