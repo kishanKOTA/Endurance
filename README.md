@@ -1,96 +1,202 @@
-🚀 Endurance
-Agentic Security, Performance & Cost Optimization for Software Systems
-Secure your systems. Optimize your resources. Verify your results. Launch with confidence.
+# 🚀 Endurance
 
-Your project. Your crew. Your mission.
+### Agentic Security, Performance & Cost Optimization for Software Systems
 
-No Developer Launches Alone.
-Project Status
-🚧 Early Development — Proposed Architecture
+**Secure your systems. Optimize your resources. Verify your results. Launch with confidence.**
 
-Endurance is a standalone, ground-up engineering platform intended for open-source release once a license is selected. The architecture, features, agents, examples, APIs and experiments described in this README are proposed, not claims of completed implementation or measured savings.
-Overview
-Endurance is an API-first, multi-agent engineering platform designed to discover, analyze, secure, and optimize software systems across technology stacks, beginning with AI-powered backend applications. Its core purpose is to deliver measurable reductions in operating cost, resource consumption, and execution latency while preserving application correctness and security.
+*Your project. Your crew. Your mission.*
 
-Inspired by Interstellar and aerospace preflight verification, Endurance represents software systems as spacecraft and specialized engineering agents as astronauts. Each astronaut brings domain-specific expertise to a shared mission: improving software security and reducing operational costs without compromising functionality, performance, or reliability.
+**No Developer Launches Alone.**
 
-Rather than treating security, performance, and cost optimization as independent problems, Endurance aims to understand their relationships, evaluate trade-offs, execute candidate improvements, and verify changes through reproducible evidence. It is not another code-generation assistant, nor simply a collection of scanners. It is intended to be the engineering control plane that measures application behavior and determines whether proposed changes actually improve it.
+---
 
-Endurance will be developed from scratch as a unified system. Prior experimentation in AI application security, computational graph optimization, runtime profiling, and plan caching informs the design, but no previous project is required or integrated as a plugin.
+## Project Status
 
-From AI applications and backend services to cloud infrastructure, distributed data pipelines, mobile applications, and blockchain systems, Endurance dynamically assembles an intelligent engineering crew tailored to each project's architecture and requirements.
-Contents
-- The Problem
-- Our Vision
-- Core Features
-- Meet the Endurance Crew
-- Supported Engineering Domains
-- System Architecture
-- Mission Execution Workflow
-- Example Mission
-- Mission Control
-- Developer Interfaces
-- Proposed CLI
-- Proposed REST API
-- Proposed Python SDK
-- What Makes Endurance Different?
-- Research & Technical Contributions
-- Benchmarking & Evaluation
-- Minimum Viable Product
-- Proposed Technology Stack
-- Security & Trust Model
-- Native Architecture and Contribution Model
-- Development Roadmap
-- Getting Started
-The Problem
-Modern software systems are becoming increasingly complex, expensive to operate, and difficult to secure.
+🚧 **Early Development — Proposed Architecture**
+
+Endurance is a standalone engineering platform being developed from scratch and intended for open-source release.
+
+The architecture, features, agents, interfaces, research objectives, and development roadmap described in this document represent the proposed system design. They should not be interpreted as currently implemented or experimentally validated capabilities.
+
+## Overview
+
+Endurance is an API-first, multi-agent engineering platform designed to discover, analyze, secure, optimize, and validate software systems across technology stacks.
+
+Inspired by *Interstellar* and aerospace preflight verification, Endurance represents software systems as spacecraft and specialized engineering agents as astronauts. Each astronaut brings domain-specific expertise to a shared mission: improving software security, computational efficiency, performance, and operational costs without compromising functionality or reliability.
+
+Rather than treating security, performance, and cost optimization as independent problems, Endurance aims to understand their relationships, evaluate trade-offs, execute candidate improvements, and verify their effectiveness through reproducible evidence.
+
+Endurance operates alongside existing AI coding assistants, development environments, and CI/CD workflows rather than replacing them.
+
+Its primary objective is not simply to generate recommendations, but to produce measurable engineering improvements.
+
+The platform is being developed from scratch as a unified system. Its architecture discovery, agent orchestration, security analysis, computational optimization, benchmarking, and validation capabilities will be implemented as native components of a single codebase.
+
+Endurance does not depend on a plugin-based architecture or on integrating previously developed independent projects.
+
+From AI applications and backend services to cloud infrastructure, distributed data pipelines, mobile applications, and blockchain systems, Endurance aims to dynamically assemble an intelligent engineering crew tailored to each project's architecture and requirements.
+
+---
+
+## Table of Contents
+
+- [The Problem](#the-problem)
+- [Our Vision](#our-vision)
+- [Core Philosophy](#core-philosophy)
+- [Core Features](#core-features)
+- [Meet the Endurance Crew](#meet-the-endurance-crew)
+- [Supported Engineering Domains](#supported-engineering-domains)
+- [System Architecture](#system-architecture)
+- [Core Subsystems](#core-subsystems)
+- [Mission Execution Workflow](#mission-execution-workflow)
+- [Security, Performance and Cost Co-Optimization](#security-performance-and-cost-co-optimization)
+- [Example Mission](#example-mission)
+- [Measuring Real Impact](#measuring-real-impact)
+- [Benchmarking and Validation](#benchmarking-and-validation)
+- [Mission Control](#mission-control)
+- [Developer Interfaces](#developer-interfaces)
+- [Proposed CLI](#proposed-cli)
+- [Proposed REST API](#proposed-rest-api)
+- [Proposed Python SDK](#proposed-python-sdk)
+- [What Makes Endurance Different?](#what-makes-endurance-different)
+- [Research and Technical Contributions](#research-and-technical-contributions)
+- [Benchmarking and Evaluation](#benchmarking-and-evaluation)
+- [Proposed Technology Stack](#proposed-technology-stack)
+- [Repository Structure](#repository-structure)
+- [Security and Trust Model](#security-and-trust-model)
+- [Native Architecture](#native-architecture)
+- [Minimum Viable Product](#minimum-viable-product)
+- [Development Roadmap](#development-roadmap)
+- [Engineering Principles](#engineering-principles)
+- [Long-Term Vision](#long-term-vision)
+- [Contributing](#contributing)
+
+---
+
+## The Problem
+
+Modern software systems are becoming increasingly complex, expensive to operate, computationally demanding, and difficult to secure.
+
+AI-assisted development has significantly accelerated application development. However, generating functional code does not necessarily guarantee that an application is secure, efficient, scalable, reliable, or production-ready.
 
 Developers frequently encounter:
+
 - Vulnerable dependencies and insecure software configurations.
 - Exposed API keys, credentials, and sensitive information.
 - Prompt injection and unsafe AI agent behavior.
 - Excessive cloud infrastructure expenses.
 - Expensive LLM inference and unnecessary token consumption.
+- Redundant API requests and model inference calls.
+- Inefficient computational workloads.
+- Excessive CPU and GPU resource utilization.
+- Unnecessary memory consumption.
+- Inefficient machine learning inference.
 - Redundant computation and inefficient database queries.
 - Overprovisioned servers and unused resources.
 - Inefficient data processing pipelines.
 - Excessive permissions and insecure access controls.
-- Fragmented security and cost-management tools.
-Security recommendations can unnecessarily increase operational expenses, while cost-saving recommendations can introduce new security vulnerabilities.
+- Performance regressions.
+- Unverified AI-generated optimization recommendations.
+- Fragmented security, observability, and cost-management tools.
 
-Existing tools provide valuable specialized capabilities, but developers still need to manually correlate findings, evaluate competing recommendations, implement changes, and verify improvements.
+Security recommendations can unnecessarily increase operational expenses, while cost-saving recommendations can introduce new security vulnerabilities or compromise application quality.
+
+Similarly, performance optimization can increase memory consumption, reduce model accuracy, or introduce unexpected application behavior.
+
+Existing engineering tools provide valuable specialized capabilities, but developers still need to manually correlate findings, evaluate competing recommendations, implement changes, and verify improvements.
 
 Endurance aims to bridge that gap.
-Our Vision
+
+---
+
+## Our Vision
+
 Provide every developer with access to an intelligent engineering crew capable of collaboratively securing and optimizing software systems, regardless of their technology stack or specialization.
 
 Endurance aims to become an intelligent security, performance, and cost optimization layer between software development and production deployment.
 
-Discover → Measure → Analyze → Correlate → Optimize → Benchmark → Verify → Launch
+**Discover → Measure → Analyze → Correlate → Optimize → Benchmark → Verify → Launch**
 
-The goal is not simply to identify problems, but to understand their root causes, generate actionable solutions, execute them in a controlled environment, and verify that the resulting benefits exceed the overhead of optimization itself.
+The goal is not simply to identify problems, but to:
 
-An optimization that cannot satisfy configured correctness, quality, security and reliability requirements is not a successful optimization, even if it reduces cost or latency. Endurance may legitimately return no recommended change when evidence is insufficient or every candidate fails.
-Core Features
-Intelligent Architecture Discovery
-Automatically discover and analyze a software project's supported architecture where evidence is available, including:
+1. Understand the architecture of a software system.
+2. Establish measurable engineering baselines.
+3. Identify security risks and computational inefficiencies.
+4. Determine their root causes.
+5. Generate actionable optimization strategies.
+6. Execute candidate improvements.
+7. Evaluate their actual effectiveness.
+8. Verify that improvements preserve application functionality.
+9. Reject changes that introduce unacceptable regressions.
+10. Provide evidence-backed engineering recommendations.
+
+Endurance aims to make secure, efficient, and reliable software development accessible regardless of a developer's primary engineering specialization.
+
+---
+
+## Core Philosophy
+
+An optimization is only valuable if it produces measurable improvement without compromising mandatory security, correctness, output quality, performance, or reliability requirements.
+
+Endurance follows six fundamental principles:
+
+- **Measure before optimizing.**
+- **Execute rather than merely recommend.**
+- **Compare against reproducible baselines.**
+- **Validate correctness, quality, and security.**
+- **Account for the cost of optimization itself.**
+- **Reject optimizations that fail verification.**
+
+Endurance does not assume that every optimization attempt will produce an improvement.
+
+A mission may conclude that:
+
+- No meaningful optimization opportunities were identified.
+- Proposed changes introduced unacceptable regressions.
+- Optimization overhead exceeded expected savings.
+- Additional runtime information is required.
+- Existing application configurations already outperform the evaluated alternatives.
+
+These are valid engineering outcomes.
+
+---
+
+## Core Features
+
+### Intelligent Architecture Discovery
+
+Automatically discover and analyze a software project's supported architecture, including:
+
 - Programming languages and frameworks.
 - Application components and services.
 - APIs and external integrations.
 - Databases and storage systems.
 - AI models and agent workflows.
+- Computational graphs.
 - Cloud infrastructure.
 - Containers and deployment configurations.
 - Dependencies and package relationships.
 - Data flows and trust boundaries.
 - Resource consumption patterns.
-Endurance constructs a shared architecture graph that provides contextual intelligence to the engineering crew.
+- Application execution paths.
+- LLM providers and model usage.
+
+Endurance constructs a shared architecture and evidence graph that provides contextual intelligence to the engineering crew.
 
 The architecture graph allows agents to understand how individual components interact rather than analyzing files and services in isolation.
-Agentic Security Intelligence
+
+For example, a single API endpoint may interact with an authentication service, a database, an embedding model, a vector store, and an external LLM provider.
+
+Endurance aims to understand the relationships between these components and identify optimization opportunities that span multiple engineering disciplines.
+
+Observed relationships are distinguished from inferred relationships. Missing architecture information is represented as unknown rather than treated as verified knowledge.
+
+### Agentic Security Intelligence
+
 Endurance identifies potential security vulnerabilities across application, infrastructure, AI, and data layers.
 
 Security capabilities include:
+
 - Static application security analysis.
 - Vulnerable dependency detection.
 - Secret and credential scanning.
@@ -100,265 +206,614 @@ Security capabilities include:
 - Cloud IAM and permission analysis.
 - Sensitive data exposure detection.
 - Prompt injection testing.
-- RAG security analysis.
+- Retrieval-Augmented Generation security analysis.
 - Unsafe AI agent tool execution.
 - Excessive agent permissions.
 - Insecure software configurations.
 - Financial denial-of-service risks.
 - Cross-component vulnerability correlation.
-Security agents use specialized tools, architecture context, and structured evidence to identify and prioritize risks.
-Agentic Cost Intelligence
+- Security regression detection.
+- Verified remediation recommendations.
+
+Security agents use native analysis capabilities, specialized engineering tools, architecture context, and structured evidence to identify and prioritize risks.
+
+Dynamic security testing will only be performed against explicitly authorized systems within appropriately isolated environments.
+
+### Agentic Cost Intelligence
+
 Endurance analyzes software systems to identify unnecessary operational expenses and inefficient resource utilization.
 
 Cost optimization capabilities include:
+
 - LLM token consumption analysis.
 - AI inference cost optimization.
 - Intelligent model selection and routing.
 - Redundant API request detection.
 - Excessive agent execution loops.
 - Database query optimization.
-- Caching opportunities.
+- Intelligent caching opportunities.
 - Cloud infrastructure cost estimation.
 - Idle resource detection.
 - Compute and memory optimization.
 - Storage optimization.
-- Network and data transfer costs.
+- Network and data transfer cost analysis.
 - Distributed computation efficiency.
 - Data pipeline optimization.
-- Blockchain transaction and gas costs.
-Endurance distinguishes between measured costs, estimated costs, and unknown costs.
+- Blockchain transaction and gas cost analysis.
+- Workload-aware resource allocation.
+- Optimization overhead analysis.
 
-Actual production expenditure requires runtime telemetry, workload information, pricing data, or authorized billing access. Repository analysis alone cannot determine exact operational expenses.
-Hardware-Aware Performance Intelligence
-Endurance aims to measure and optimize real application execution, not just make assumptions from static source code.
+Endurance distinguishes between:
 
-The initial performance engine will support Python services and PyTorch inference workloads through:
-- End-to-end API latency, throughput, and error-rate profiling.
-- CPU time, memory allocation, and peak resident memory measurements.
-- GPU kernel timing, utilization, memory allocation, and peak device memory.
-- Computational graph extraction and dependency analysis using PyTorch FX where supported.
-- Identification of redundant and unnecessarily expensive computation.
-- Graph transformations such as safe dead-code elimination and supported operator fusion patterns.
-- Evaluation of eager execution, standard compilation, batch-size choices, precision strategies, and other safe candidate configurations.
-- Hardware-aware selection of execution plans under memory, cost, and latency constraints.
-- Validation of transformed model outputs against a baseline using defined numerical tolerances and task-specific quality metrics.
-- Reusable optimization plans keyed by graph structure, input signature, relevant configuration, runtime/compiler version, and hardware characteristics.
-Graph-level fusion does not automatically imply kernel-level fusion or speedup. Endurance will measure actual execution, including compilation and warm-up overhead, and compare its native strategy against established baselines such as unmodified PyTorch eager execution and standard compilation. Unsupported workloads must fall back safely, not be reported as optimized.
-LLM and Agent Workflow Optimization
-For applications that rely on external model providers or locally hosted LLMs, Endurance aims to identify cost and latency inefficiencies at the request and workflow level.
-- Instrument supported LLM calls and capture actual input/output token usage, provider/model identity, latency, errors, and retries.
-- Construct a per-request execution graph linking retrieval, inference, tool calls, and downstream operations.
-- Identify redundant calls, oversized context, duplicated retrieval, excessive retries, and avoidable agent loops.
-- Evaluate context deduplication, tenant-isolated caching, bounded execution, model routing, and batching when workload requirements allow.
-- Measure task-specific quality using a representative evaluation dataset and explicit acceptance thresholds.
-- Compare cost and latency before and after each candidate under the same workload.
-Caching must respect authorization, tenant boundaries, data freshness, and request semantics. Model substitution or prompt reduction must satisfy the application's evaluation criteria; fewer tokens alone are not proof of improvement. Endurance cannot optimize the internal execution of a proprietary hosted model without control of that runtime, but can optimize how an application uses it.
-Security, Performance & Cost Co-Optimization
-Security-constrained cost and performance co-optimization is the proposed central technical contribution of Endurance.
+- Measured resource consumption.
+- Actual expenditure obtained from authorized billing records.
+- Estimated expenditure derived from documented pricing.
+- Unknown expenditure when sufficient information is unavailable.
 
-Traditional security and cost optimization workflows frequently operate independently. Endurance aims to coordinate both objectives within a shared decision-making framework.
+Repository analysis alone cannot determine exact operational expenses.
 
-The security agents identify vulnerabilities and required protections, while cost agents identify inefficient resource consumption and optimization opportunities.
+Actual production expenditure requires runtime telemetry, workload information, pricing data, or authorized billing access.
 
-Domain-specific agents evaluate the technical implications of proposed changes.
+### LLM and Agent Workflow Optimization
 
-The optimization engine then evaluates candidate solutions based on:
-- Security requirements.
-- Operational cost.
-- Performance.
-- Functionality.
-- Reliability.
-- Implementation complexity.
-- Verification evidence.
-The optimization objective is to minimize normalized operating cost and latency (or maximize throughput under a fixed budget), while satisfying mandatory security, output quality, functionality, and reliability constraints. The developer sets the primary objective and thresholds for other metrics.
+Endurance aims to optimize applications that interact with external LLM providers or locally hosted language models.
 
-Security protections cannot simply be removed to reduce expenses.
+Planned capabilities include:
 
-For example:
-- A cost agent recommends reducing expensive AI model usage.
-- A security agent evaluates whether the replacement model introduces new vulnerabilities.
-- A domain specialist evaluates functionality and response quality.
-- The optimization engine benchmarks feasible configurations and selects an acceptable configuration using measured evidence.
-- The remediation agent implements and verifies the approved changes.
-Endurance aims to identify solutions that satisfy security, performance, and financial objectives rather than optimizing one at the expense of the others. If no candidate satisfies mandatory constraints, the original configuration remains unchanged. Candidate exploration has a fixed time, compute, token, and cost budget.
-Measured Savings and Optimization Economics
-Endurance will separately record operating cost, optimization cost, and uncertainty.
-Result Type	Meaning
-Measured usage	Observed tokens, GPU/CPU time, memory, requests, bytes, and other instrumented quantities
-Measured spend	Authorized provider or billing record for the relevant workload and period
-Estimated spend	Measured or modeled usage multiplied by documented rates and billing assumptions
-Unknown	Insufficient data; no savings claim
-For workloads with a stable request mix, use comparable units such as cost per 1,000 successful requests or cost per 1,000 quality-passing tasks. Failed requests, retry costs, cache warm-up, and relevant infrastructure costs are included where observable. If only part of the bill is observed, the scope is explicitly labeled.
-Gross savings over N comparable requests = (baseline cost/request - candidate cost/request) × N
-Net savings over N requests = gross savings - one-time optimization cost
-                              - incremental ongoing optimization/monitoring costs
-Break-even requests = one-time optimization cost / net recurring savings per request
-The break-even formula applies only when per-request recurring savings are positive and rates and workload assumptions are comparable. Endurance will not infer actual cloud expenditure from GPU memory reductions alone, nor extrapolate short experiments to production bills without exposing the assumptions.
-Cross-Domain Risk Intelligence
+- Input and output token profiling.
+- Request-level LLM cost attribution.
+- Redundant model call detection.
+- Context deduplication.
+- Prompt and context optimization.
+- Intelligent response caching.
+- Tenant-isolated embedding caching.
+- Model routing.
+- Request batching where appropriate.
+- Agent loop optimization.
+- Redundant tool execution detection.
+- Retrieval operation optimization.
+- Retry and execution budget management.
+- Output quality evaluation.
+
+For example, a retrieval-augmented generation application may perform multiple embedding, retrieval, reranking, and generation operations for a single request.
+
+Endurance aims to construct a request execution graph, identify unnecessary computation, generate optimization candidates, and benchmark the resulting changes.
+
+Reducing token usage or replacing a model is not considered successful if application quality falls below the configured requirements.
+
+Caching must preserve authorization boundaries, data freshness, privacy, and request semantics.
+
+Endurance can optimize how applications use external models, but it does not claim access to or control over the internal execution of proprietary hosted language models.
+
+### Hardware-Aware Performance Intelligence
+
+Endurance aims to optimize real software execution and machine learning workloads through runtime profiling, computational analysis, and hardware-aware decision-making.
+
+Planned capabilities include:
+
+- CPU runtime profiling.
+- GPU runtime profiling.
+- Memory utilization analysis.
+- Peak memory consumption measurement.
+- Throughput analysis.
+- Execution latency analysis.
+- Computational graph extraction.
+- Operator dependency analysis.
+- Redundant computation detection.
+- Dead-code elimination.
+- Operator fusion.
+- Execution plan optimization.
+- Hardware-aware strategy selection.
+- Optimization plan caching.
+- Batch-size optimization.
+- Inference workload optimization.
+- Compilation overhead analysis.
+- Model output equivalence validation.
+
+For supported machine learning workloads, Endurance will explore computational graph transformations using PyTorch FX and evaluate candidate execution strategies against established runtime and compiler baselines.
+
+The performance engine aims to understand relationships between:
+
+- Execution latency.
+- Computational complexity.
+- Hardware capabilities.
+- Memory availability.
+- Throughput.
+- Compilation overhead.
+- Operational expenditure.
+- Numerical correctness.
+- Model output quality.
+
+Graph-level transformations do not automatically imply actual GPU kernel fusion or improved execution performance.
+
+Endurance will measure the transformed workload rather than assume a graph optimization is beneficial.
+
+### Intelligent Optimization Plan Caching
+
+Repeatedly analyzing identical computational workloads may introduce unnecessary optimization overhead.
+
+Endurance aims to store validated execution strategies and reuse them when the execution environment remains compatible.
+
+Optimization plans may be indexed using:
+
+- Computational graph fingerprints.
+- Model architecture.
+- Input shape and data type.
+- Hardware characteristics.
+- Runtime and compiler versions.
+- Precision configuration.
+- Optimization constraints.
+- Relevant application policies.
+
+A cached strategy must be invalidated or revalidated when important execution conditions change.
+
+The objective is to reduce repeated optimization work while maintaining correctness and hardware compatibility.
+
+Plan caching is distinct from caching application responses or user data.
+
+### Cross-Domain Risk Intelligence
+
 Endurance correlates findings across different engineering disciplines.
 
 For example:
+
 - Nova identifies a prompt injection vulnerability.
 - Vector discovers an API endpoint without rate limiting.
 - Nimbus identifies an expensive cloud-hosted inference service.
+- Helios identifies computationally expensive execution paths.
 - Kepler estimates the financial impact of excessive requests.
-- Sentinel correlates the findings into a potential security and financial risk.
+- Sentinel correlates these findings into a potential security and financial risk.
+
 Instead of presenting unrelated warnings, Endurance aims to understand how these findings interact across the entire system.
 
-The platform then generates coordinated mitigation strategies.
-Intelligent Agent Collaboration
-Endurance dynamically assembles specialized engineering agents according to the project's architecture.
+The platform then generates coordinated mitigation and optimization strategies.
+
+### Intelligent Agent Collaboration
+
+Endurance dynamically assembles specialized engineering agents according to the project's architecture and mission objectives.
 
 Agents can:
+
 - Discover relevant engineering problems.
 - Select appropriate analysis tools.
-- Execute authorized security and cost checks.
+- Execute authorized security and performance checks.
 - Share structured findings.
 - Request additional evidence.
 - Collaboratively evaluate risks.
 - Generate candidate solutions.
+- Evaluate optimization trade-offs.
 - Challenge conflicting recommendations.
 - Verify proposed improvements.
-- Escalate uncertain or sensitive decisions for human review.
-Agents operate through a shared mission state and architecture graph.
+- Escalate uncertain decisions for human review.
+
+Agents operate through a shared mission state, architecture graph, and evidence model.
 
 The objective is to create a collaborative engineering system rather than a collection of independent AI-generated reports.
-Verified Automated Remediation
+
+Deterministic algorithms and measurement tools remain responsible for collecting and validating evidence. Agentic reasoning assists with interpretation, planning, and candidate generation.
+
+### Verified Automated Remediation
+
 Endurance aims to move beyond problem detection by generating actionable and verifiable improvements.
 
 The remediation workflow includes:
-1. Identify a security vulnerability or cost inefficiency.
+
+1. Identify a security vulnerability, performance bottleneck, or cost inefficiency.
 2. Determine its root cause.
 3. Generate candidate code or configuration changes.
-4. Evaluate expected security and cost impacts.
+4. Evaluate expected security, performance, and cost impacts.
 5. Obtain developer approval.
 6. Apply changes within an isolated environment.
 7. Execute security checks and regression tests.
 8. Benchmark resource consumption and performance.
-9. Compare results against the original system.
-10. Accept, reject, or revise the proposed solution.
+9. Evaluate application output quality.
+10. Compare results against the original system.
+11. Accept, reject, or revise the proposed solution.
+12. Generate evidence-backed reports and reviewable pull requests.
+
 Endurance prioritizes verified improvements over untested AI-generated fixes.
-Benchmarking and Evidence Engine
-The evidence engine is the foundation for distinguishing useful optimization from generated recommendations.
 
-Every candidate is evaluated against a versioned baseline:
-1. Record the source revision, dependency lock, configuration, hardware, runtime versions, test dataset, workload seed, and budget.
-2. Execute representative authorized workloads, including correctness and quality checks.
-3. Record observed runtime, resource usage, cost data, and security evidence.
-4. Apply a candidate change to an isolated copy of the same revision.
-5. Repeat the workload under comparable conditions, including comparable warm-up and cache state.
-6. Report distributions, not only averages; record sample counts, p50/p95 latency, throughput, errors, and measurement variability.
-7. Compare security findings, regression tests, quality metrics, and resource thresholds.
-8. Reject candidates with unacceptable regressions, inconsistent evidence, or insufficient measurable improvement.
-For stochastic LLM applications, quality is assessed over a defined task dataset, allowing repeated runs where needed. For deterministic ML workloads, numerical equivalence and model-specific quality measures are used. Failed or incomplete benchmarks remain visible and do not count as successful improvements.
+### Launch Readiness Engine
 
-Raw benchmark artifacts, test output, security findings, reasons for rejection, and measurement provenance are kept together in an auditable mission record. Repeated benchmarking should quantify variation and use conservative acceptance rules, rather than choosing the fastest observed sample.
-Launch Readiness Engine
 Endurance evaluates deployment readiness through deterministic engineering policies and verification evidence.
-Status	Description
-🟢 GO	Mandatory evaluated security, cost, performance, quality, functionality, and reliability policies have passed; the mission has sufficient evidence.
-🟡 HOLD	Additional evidence, testing, inconclusive benchmarks, or manual review is required.
-🔴 NO-GO	Critical vulnerabilities or mandatory policy violations remain unresolved.
-A GO decision represents compliance with the evaluated policies and evidence for a specific revision and workload. It does not guarantee complete software security, globally optimal operating costs, or approval to deploy. Deployment remains under developer control.
-Meet the Endurance Crew
-Each astronaut represents a specialized engineering discipline with its own tools, responsibilities, and optimization capabilities.
-Astronaut	Specialization	Responsibilities
-🧭 Atlas	Architecture Intelligence	Architecture discovery, dependency mapping, trust boundaries, and crew assembly.
-🛡️ Sentinel	Cybersecurity	Vulnerability detection, security policies, risk analysis, and access control.
-💰 Kepler	Cost Intelligence	Cost attribution, resource analysis, financial risk, and optimization strategies.
-🧠 Nova	AI & Machine Learning	Prompt injection, agent safety, inference costs, token efficiency, model routing, and task-quality evaluation.
-⚡ Helios	Compute & Performance Engineering	Runtime profiling, computational graphs, model transformations, hardware-aware strategy selection, and performance benchmarking.
-🌐 Pixel	Web Engineering	Client-side security, exposed credentials, bandwidth, and asset optimization.
-🛰️ Orbit	Data Engineering	Data security, pipeline efficiency, storage costs, and distributed computation.
-⚙️ Vector	Backend Engineering	API security, database access, query optimization, caching, and service efficiency.
-☁️ Nimbus	Cloud & DevOps	IAM, container security, infrastructure costs, and cloud resource optimization.
-📱 Luna	Mobile Engineering	Mobile security, secure storage, network usage, and resource efficiency.
-⛓️ Chain	Blockchain	Smart contract security, gas optimization, and transaction costs.
-🔧 Patch	Remediation Engineering	Code repair, regression testing, benchmarking, and fix verification.
-👨‍🚀 Apollo	Mission Commander	Mission coordination, conflict resolution, policy enforcement, and launch readiness.
-The crew is dynamically assembled according to the project's architecture rather than activating every agent for every mission. These are named first-party engineering roles backed by native software components, not thirteen independent LLM conversations. Deterministic analysis tools perform measurement; a bounded agent may interpret evidence and propose candidates. Apollo enforces policies in code, not by trusting a model's opinion.
-Supported Engineering Domains
-Endurance is designed to become technology-agnostic through maintained first-party internal modules and standardized engineering data contracts. Technology support is developed within the unified codebase, not loaded as third-party plugins.
-Engineering Domain	Security Focus	Cost Optimization Focus
-AI & Machine Learning	Prompt injection, model abuse, data leakage	Inference, tokens, model selection, quality-constrained optimization
-Compute & Performance	Unsafe transformations, resource exhaustion	CPU/GPU latency, throughput, memory, graph optimization
-Agentic AI	Unsafe tools, excessive permissions	Agent loops, redundant tool calls
-Backend Engineering	API security, authentication, authorization	Queries, caching, computation
-Frontend Engineering	XSS, exposed credentials	Bandwidth, bundle size, asset delivery
-Data Engineering	Data access, sensitive information	Pipeline execution, storage, shuffling
-Cloud Computing	IAM, infrastructure security	Compute, storage, networking
-DevOps	Container security, CI/CD permissions	Build costs, deployment resources
-Databases	SQL injection, access control	Query execution, indexing, replication
-Mobile Development	Insecure storage, communication	Network and device resource consumption
-Blockchain	Smart contract vulnerabilities	Gas and transaction costs
-Additional engineering domains may be added through reviewed source contributions implementing internal interfaces and corresponding tests.
+
+| Status | Description |
+|---|---|
+| 🟢 GO | Mandatory evaluated security, cost, functionality, performance, quality, and reliability policies have passed. |
+| 🟡 HOLD | Additional evidence, testing, inconclusive benchmark results, or manual review is required. |
+| 🔴 NO-GO | Critical vulnerabilities or mandatory policy violations remain unresolved. |
+
+A GO decision represents compliance with evaluated policies for a specific software revision, workload, and verification scope.
+
+It does not guarantee complete software security or globally optimal operational costs.
+
+Deployment remains under developer control.
+
+---
+
+## Meet the Endurance Crew
+
+Each astronaut represents a specialized engineering discipline with its own responsibilities, analysis capabilities, and optimization objectives.
+
+| Astronaut | Specialization | Responsibilities |
+|---|---|---|
+| 🧭 Atlas | Architecture Intelligence | Architecture discovery, dependency mapping, trust boundaries, execution graphs, and crew assembly. |
+| 🛡️ Sentinel | Cybersecurity | Vulnerability detection, security policies, risk analysis, authentication, and access control. |
+| 💰 Kepler | Cost Intelligence | Cost attribution, resource analysis, operational expenditure, and optimization strategies. |
+| 🧠 Nova | AI & Machine Learning | Prompt injection, agent safety, inference costs, token efficiency, model routing, and output quality evaluation. |
+| ⚡ Helios | Compute & Performance Engineering | CPU/GPU profiling, computational graphs, memory optimization, compiler transformations, and execution benchmarking. |
+| 🌐 Pixel | Web Engineering | Client-side security, exposed credentials, bandwidth, rendering efficiency, and asset optimization. |
+| 🛰️ Orbit | Data Engineering | Data security, pipeline efficiency, storage costs, and distributed computation. |
+| ⚙️ Vector | Backend Engineering | API security, database access, query optimization, caching, and service efficiency. |
+| ☁️ Nimbus | Cloud & DevOps | IAM, container security, cloud infrastructure expenses, observability, and resource optimization. |
+| 📱 Luna | Mobile Engineering | Mobile security, secure storage, network usage, and resource efficiency. |
+| ⛓️ Chain | Blockchain | Smart contract security, gas optimization, and transaction costs. |
+| 🔧 Patch | Remediation Engineering | Code repair, regression testing, benchmarking, and optimization verification. |
+| 👨‍🚀 Apollo | Mission Commander | Mission coordination, conflict resolution, deterministic policy enforcement, and launch readiness. |
+
+The crew is dynamically assembled according to the project's architecture rather than activating every agent for every mission.
+
+For example:
+
+- An AI-powered backend application may require Atlas, Sentinel, Kepler, Nova, Vector, Patch, and Apollo.
+- A GPU-based inference application may additionally require Helios.
+- A distributed data processing system may require Orbit and Nimbus.
+- A blockchain application may require Chain.
+
+These astronauts represent native engineering capabilities within Endurance. They are not independent plugins or necessarily separate LLM conversations.
+
+---
+
+## Supported Engineering Domains
+
+Endurance is designed to become technology-agnostic through maintained first-party engineering subsystems.
+
+| Engineering Domain | Security Focus | Performance and Cost Focus |
+|---|---|---|
+| AI & Machine Learning | Prompt injection, model abuse, data leakage | Inference, tokens, model selection |
+| Agentic AI | Unsafe tools, excessive permissions | Agent loops, redundant tool calls |
+| Compute Engineering | Resource exhaustion, unsafe execution | CPU/GPU efficiency, memory, throughput |
+| Backend Engineering | API security, authentication, authorization | Queries, caching, computation |
+| Frontend Engineering | XSS, exposed credentials | Rendering, bandwidth, bundle size |
+| Data Engineering | Data access, sensitive information | Pipeline execution, storage, shuffling |
+| Cloud Computing | IAM, infrastructure security | Compute, storage, networking |
+| DevOps | Container security, CI/CD permissions | Build costs, deployment resources |
+| Databases | SQL injection, access control | Query execution, indexing, replication |
+| Mobile Development | Insecure storage, communication | Network and device resource consumption |
+| Blockchain | Smart contract vulnerabilities | Gas and transaction costs |
 
 Universal technology support is a long-term architectural goal rather than an initially implemented capability.
-System Architecture
+
+Additional engineering domains will be developed as native components within the unified Endurance codebase.
+
+---
+
+## System Architecture
+
 ```mermaid
 flowchart TD
-    A["Developer interfaces<br/>CLI · REST API · MCP · SDK · GitHub"] --> B[Mission Control]
-    B --> C[Atlas: architecture discovery]
-    C --> D[(Shared architecture and evidence graph)]
-    C --> E[Baseline workload and measurements]
+    A["Developer Interfaces<br/>CLI · REST API · SDK · MCP · GitHub"] --> B["Mission Control"]
+
+    B --> C["Atlas<br/>Architecture Discovery"]
+
+    C --> D["Shared Architecture & Evidence Graph"]
+    C --> E["Baseline Workload Profiling"]
+
     E --> D
-    D --> F[Dynamic crew selection]
-    F --> G[Sentinel: security]
-    F --> H[Kepler: cost]
-    F --> I[Helios: compute and performance]
-    F --> J[Nova and domain specialists]
-    G --> K[Risk correlation and candidate planning]
-    H --> K
-    I --> K
-    J --> K
-    K --> L[Security-constrained multi-objective optimization]
-    L --> M[Patch: proposed change and developer approval]
-    M --> N[Isolated execution workers]
-    N --> O[Benchmarking and validation]
-    O --> P[Apollo: deterministic policy evaluation]
-    P -->|Verified| Q[Report and reviewed pull request]
-    P -->|Rejected; budget remains| K
-    P -->|Insufficient evidence or exhausted budget| R[HOLD or NO-GO; preserve baseline]
-    O --> D
-    Q --> S[Developer dashboard and audit artifacts]
-    R --> S
+
+    D --> F["Dynamic Crew Assembly"]
+
+    F --> G["Sentinel<br/>Security Intelligence"]
+    F --> H["Kepler<br/>Cost Intelligence"]
+    F --> I["Nova<br/>AI & LLM Optimization"]
+    F --> J["Helios<br/>Compute & Performance"]
+    F --> K["Domain-Specific Specialists"]
+
+    G --> L["Risk Correlation & Candidate Generation"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
+
+    L --> M["Constrained Optimization Engine"]
+
+    M --> N["Patch<br/>Proposed Changes & Approval"]
+
+    N --> O["Isolated Execution Workers"]
+
+    O --> P["Benchmarking & Validation"]
+
+    P --> Q["Apollo<br/>Deterministic Policy Evaluation"]
+
+    Q --> R{"Verification Result"}
+
+    R -->|Accepted| S["Verified Optimization"]
+    R -->|Rejected and budget remains| M
+    R -->|Insufficient evidence or failed policy| T["HOLD / NO-GO"]
+
+    S --> U["Optimization Report"]
+    S --> V["Reviewable Pull Request"]
+
+    P --> D
+
+    U --> W["Mission Control Dashboard"]
+    V --> W
+    T --> W
 ```
-Architectural Layers
-Layer	Responsibility
-Developer interfaces	Submit missions, configure objectives and budgets, review evidence and approve proposed changes
-Control plane	Mission state, queue scheduling, agent coordination, evidence addressing, candidate ranking, authorization and policies
-Analysis and optimization	Native architecture discovery, security rules, request profiling, graph analysis, cost calculation, and candidate generation
-Execution plane	Isolated workload runs, benchmarks, automated tests, limits, retries, cancellation, and artifact collection
-Evidence and analytics	Versioned graph, results, trace data, baseline/candidate comparisons, audit trail, and historical optimization plans
-The control plane does not execute arbitrary repository code in its own process. Workers receive scoped jobs, operate on isolated snapshots, and return structured artifacts. For untrusted third-party workloads, stronger isolation than ordinary containers may be required.
-Native First-Party Subsystem Architecture
-Endurance will begin as a modular monolith for the API and orchestration logic with separate execution workers. Native modules communicate through typed internal contracts, and can be separated into services only when measured scaling requirements justify it.
-- No external plugin loader, plugin registry, plugin SDK, or dynamically downloaded third-party executable extensions.
-- No dependency on the source code of past projects; the graph compiler, profiler, co-optimizer, mission scheduler, and security findings pipeline are developed as part of Endurance.
-- Mature standard libraries and frameworks may be used for parsing, computation, transport, persistence, and container execution.
-- Established external analysis tools may be used as bounded tool integrations and benchmark comparators, not as substitutes for the central intelligence, profiling, optimization, and verification logic.
-Shared Architecture and Evidence Graph
-Atlas builds a typed graph of the software system. It is distinct from Helios's computational graph of model operations.
-Graph Entity	Examples
-Application node	Service, endpoint, module, dependency, database, queue, model, infrastructure resource
-Relationship	Imports, invokes, queries, deploys to, depends on, reads from, trusts, has permission to
-Observation	Token count, latency, resource usage, trace span, dependency version, test output
-Finding	Security issue, bottleneck, waste, policy violation, or correlated risk
-Candidate	Proposed code/configuration diff, affected entities, expected trade-offs
-Evidence	Commit hash, workload ID, source location, analysis tool version, test or benchmark artifact
-Each graph edge and finding should have provenance, confidence information, and an explicit distinction between observed and inferred relationships. Unknown relationships are not silently converted into facts. The graph is versioned with the repository revision and benchmark workload.
-Mission State and Data Model
-Core persisted records include Project, RepositoryRevision, Mission, Workload, AgentRun, ArchitectureNode, ArchitectureEdge, Finding, OptimizationCandidate, BenchmarkRun, EvidenceArtifact, PolicyEvaluation, and Approval.
 
-A mission should have explicit durable states:
-CREATED → DISCOVERING → BASELINING → ANALYZING → PLANNING
-        → AWAITING_APPROVAL → EXECUTING → VERIFYING
-        → GO / HOLD / NO_GO
+### Architectural Layers
 
-Other terminal states: FAILED, CANCELLED, BUDGET_EXHAUSTED
-Jobs use idempotency keys, timeouts, bounded retries, cancellation and durable state transitions. Candidate failure is not necessarily mission failure. Partial results and reasons for skipped work are preserved.
-Evidence Contract
-The planned structured contract for an observation records its source, scope, and measurement method:
+| Layer | Responsibility |
+|---|---|
+| Developer Interfaces | Mission configuration, repository ingestion, evidence review, approvals, developer integration |
+| Control Plane | Mission orchestration, agent coordination, task scheduling, policies, candidate ranking |
+| Analysis Layer | Architecture discovery, security analysis, workload classification, profiling |
+| Optimization Layer | Candidate generation, graph transformations, cost modeling, constrained strategy search |
+| Execution Plane | Isolated workload execution, parallel experiments, testing, artifact collection |
+| Validation Layer | Correctness, security, quality, performance, and cost verification |
+| Evidence and Analytics | Architecture graphs, benchmark history, execution traces, optimization plans, audit records |
+| Presentation Layer | Engineering dashboard, reports, mission visualization, pull request summaries |
+
+Endurance will initially use a modular backend architecture with separate controlled execution workers.
+
+Individual components may be separated into distributed services when actual scalability requirements justify it.
+
+---
+
+## Core Subsystems
+
+### 1. Architecture Intelligence Engine
+
+Responsible for understanding software systems and identifying relevant engineering context.
+
+Responsibilities:
+
+- Source repository ingestion.
+- Programming language identification.
+- Framework detection.
+- Dependency graph construction.
+- Service relationship mapping.
+- Application execution path discovery.
+- API endpoint identification.
+- Database and storage discovery.
+- Cloud resource identification.
+- AI workflow classification.
+- Trust boundary analysis.
+- Dynamic crew selection.
+
+### 2. Mission Orchestration Engine
+
+The central coordination layer of Endurance.
+
+Responsibilities:
+
+- Mission lifecycle management.
+- Task decomposition.
+- Agent coordination.
+- Dependency-aware task scheduling.
+- Mission budget allocation.
+- Shared mission state.
+- Failure handling.
+- Retry management.
+- Task cancellation.
+- Candidate evaluation coordination.
+- Execution policy enforcement.
+
+The initial orchestration engine will be implemented using native Python task graphs, explicit state transitions, and bounded agent execution logic.
+
+### 3. Security Intelligence Engine
+
+Responsible for identifying and correlating software security risks.
+
+Responsibilities:
+
+- Native security rule execution.
+- Static application analysis.
+- Dependency risk identification.
+- Secret detection.
+- Configuration analysis.
+- API security evaluation.
+- AI security analysis.
+- Finding deduplication.
+- Evidence-based vulnerability classification.
+- Security regression testing.
+- Remediation verification.
+
+### 4. LLM Optimization Engine
+
+Responsible for reducing unnecessary LLM-related expenditure and latency.
+
+Responsibilities:
+
+- LLM request instrumentation.
+- Token consumption measurement.
+- Request execution graph construction.
+- Context and retrieval analysis.
+- Redundant request identification.
+- Caching strategy evaluation.
+- Model routing evaluation.
+- Agent execution optimization.
+- Output quality validation.
+
+### 5. Computational Performance Engine
+
+Responsible for profiling and optimizing application execution.
+
+Responsibilities:
+
+- CPU and GPU profiling.
+- Memory analysis.
+- Computational graph extraction.
+- Hardware characterization.
+- Bottleneck identification.
+- Native graph transformations.
+- Execution strategy generation.
+- Hardware-aware candidate evaluation.
+- Optimization plan caching.
+- Model output equivalence testing.
+
+### 6. Cost Intelligence Engine
+
+Responsible for attributing and evaluating operational expenditure.
+
+Responsibilities:
+
+- Provider usage tracking.
+- Computational resource measurement.
+- LLM cost modeling.
+- Cloud pricing analysis.
+- Cost attribution across application components.
+- Resource utilization analysis.
+- Optimization overhead accounting.
+- Net savings calculation.
+- Break-even workload estimation.
+
+### 7. Constrained Optimization Engine
+
+Responsible for generating, evaluating, and ranking feasible optimization candidates.
+
+The optimization process combines:
+
+- Deterministic algorithms.
+- Heuristic search.
+- Runtime profiling.
+- Mathematical cost models.
+- Graph analysis.
+- Agentic reasoning.
+- Measured benchmark results.
+
+Candidate exploration will be bounded by:
+
+- Maximum analysis expenditure.
+- Maximum number of candidates.
+- Execution time limits.
+- Token budgets.
+- Available hardware resources.
+- Security policies.
+
+### 8. Isolated Execution Engine
+
+Responsible for executing authorized application workloads and optimization experiments.
+
+Responsibilities:
+
+- Controlled workload execution.
+- Containerized execution.
+- Source revision isolation.
+- Resource limits.
+- Execution timeouts.
+- Artifact collection.
+- Parallel benchmarking.
+- Distributed task execution where needed.
+- Bounded retries.
+- Failure recovery.
+- Cancellation.
+
+Untrusted application code must not execute directly within the main orchestration process.
+
+### 9. Benchmarking Engine
+
+Responsible for establishing reproducible measurements.
+
+Responsibilities:
+
+- Baseline benchmark creation.
+- Candidate benchmark execution.
+- Resource usage measurement.
+- Latency distribution analysis.
+- Throughput measurement.
+- Statistical comparison.
+- Compilation overhead measurement.
+- Benchmark artifact storage.
+- Historical performance comparison.
+
+### 10. Validation Engine
+
+Responsible for determining whether candidate changes are acceptable.
+
+Responsibilities:
+
+- Automated regression testing.
+- Application correctness validation.
+- Model output equivalence testing.
+- LLM output quality evaluation.
+- Security re-evaluation.
+- Performance regression detection.
+- Resource constraint verification.
+- Cost comparison.
+- Optimization acceptance and rejection.
+
+### 11. Evidence and Analytics Engine
+
+Responsible for collecting, organizing, and analyzing mission evidence.
+
+Responsibilities:
+
+- Versioned architecture graphs.
+- Execution traces.
+- Structured findings.
+- Benchmark results.
+- Optimization history.
+- Cost and resource trends.
+- Candidate comparison.
+- Rejected candidate tracking.
+- Evidence provenance.
+- Audit records.
+
+### 12. Launch Readiness Engine
+
+Responsible for deterministic policy evaluation and mission decisions.
+
+It evaluates:
+
+- Security requirements.
+- Correctness requirements.
+- Performance thresholds.
+- Output quality requirements.
+- Operational cost constraints.
+- Reliability requirements.
+- Required approvals.
+- Available verification evidence.
+
+Apollo represents this decision-making layer.
+
+---
+
+## Shared Architecture and Evidence Graph
+
+Endurance maintains a shared architecture graph that represents the relationships between software components.
+
+The architecture graph is distinct from the computational graph used for machine learning optimization.
+
+| Entity | Examples |
+|---|---|
+| Application Components | APIs, services, modules, functions |
+| Infrastructure | Containers, virtual machines, cloud services |
+| Data Systems | Databases, queues, storage systems |
+| AI Components | Language models, embedding models, vector stores |
+| Relationships | Imports, invokes, queries, deploys to, depends on |
+| Security Context | Permissions, trust boundaries, data access |
+| Runtime Observations | Latency, token usage, memory, execution time |
+| Findings | Vulnerabilities, bottlenecks, inefficiencies |
+| Optimization Candidates | Proposed code or configuration changes |
+| Evidence | Test outputs, traces, benchmarks, source locations |
+
+Every finding should contain information such as:
+
+- Finding identifier.
+- Affected component.
+- Source location.
+- Finding category.
+- Severity or priority.
+- Supporting evidence.
+- Confidence and limitations.
+- Proposed remediation.
+- Verification status.
+- Related findings.
+
+### Proposed Evidence Contract
+
+```json
 {
   "mission_id": "mission_demo",
   "revision": "baseline_commit",
@@ -372,592 +827,1551 @@ The planned structured contract for an observation records its source, scope, an
   "artifact_id": "trace_demo",
   "sample_count": 100
 }
-This is a proposed schema and illustrative record. Missing observations are represented as unknown, not zero. Cost estimates additionally reference the pricing snapshot and billing assumptions. Evidence is sanitized before display or external model use.
-Mission Execution Workflow
-Phase 1 — Discovery
+```
+
+The evidence schema is a proposed design.
+
+Unknown measurements must be represented as unknown rather than zero.
+
+---
+
+## Mission State Management
+
+A mission represents a complete engineering analysis and optimization workflow.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Created
+    Created --> Discovering
+    Discovering --> Baselining
+    Baselining --> Analyzing
+    Analyzing --> Planning
+    Planning --> AwaitingApproval
+    AwaitingApproval --> Executing
+    Executing --> Benchmarking
+    Benchmarking --> Verifying
+    Verifying --> GO
+    Verifying --> HOLD
+    Verifying --> NO_GO
+    Verifying --> Planning: Rejected candidate; budget remains
+    GO --> [*]
+    HOLD --> [*]
+    NO_GO --> [*]
+```
+
+Additional terminal mission states may include:
+
+- FAILED
+- CANCELLED
+- BUDGET_EXHAUSTED
+
+Core persisted entities include:
+
+- Project
+- RepositoryRevision
+- Mission
+- Workload
+- AgentRun
+- ArchitectureNode
+- ArchitectureEdge
+- Finding
+- OptimizationCandidate
+- BenchmarkRun
+- EvidenceArtifact
+- PolicyEvaluation
+- Approval
+
+Mission state transitions will be explicit, durable, auditable, and recoverable where appropriate.
+
+---
+
+## Mission Execution Workflow
+
+### Phase 1 — Discovery
+
 Atlas analyzes the repository, discovers the technology stack, maps dependencies, and constructs an architecture graph.
-Phase 2 — Baseline and Crew Assembly
-Endurance first records the repository revision, workload, available telemetry, test suite, deployment constraints, and baseline performance. Endurance selects relevant agents and analysis tools based on the discovered architecture, mission objectives, and available execution budget.
-Phase 3 — Security, Performance & Cost Analysis
-Sentinel, Kepler, Helios, and domain specialists execute authorized analysis tools to identify vulnerabilities, financial risks, and resource inefficiencies.
-Phase 4 — Collaborative Intelligence
+
+### Phase 2 — Baseline Measurement
+
+Endurance executes representative authorized workloads and records:
+
+- Application behavior.
+- Resource consumption.
+- Performance characteristics.
+- LLM usage.
+- Operational expenditure or estimates.
+- Security findings.
+- Correctness and output quality.
+
+### Phase 3 — Crew Assembly
+
+Endurance selects relevant agents based on the discovered architecture, mission objectives, available evidence, and execution budget.
+
+### Phase 4 — Security, Performance and Cost Analysis
+
+Sentinel, Kepler, Nova, Helios, and domain specialists identify vulnerabilities, bottlenecks, financial risks, and computational inefficiencies.
+
+### Phase 5 — Collaborative Intelligence
+
 Agents share findings, correlate risks, identify root causes, and generate candidate improvements.
-Phase 5 — Co-Optimization
-The optimization engine evaluates proposed changes against configured security, cost, functionality, output quality, reliability, and performance constraints. Estimated trade-offs prioritize candidates; measured evidence determines acceptance.
-Phase 6 — Remediation
-Patch generates code or configuration changes and presents them for developer approval.
-Phase 7 — Verification
-Approved changes are evaluated through security checks, regression tests, task-quality evaluation, performance benchmarks, and cost comparisons. Endurance reports both operational savings and analysis overhead under documented assumptions.
-Phase 8 — Launch Decision
-Apollo evaluates the resulting evidence and generates a GO, HOLD, or NO-GO decision. It may recommend a reviewed pull request, never automatically deploy without authorization.
-Example Mission
+
+### Phase 6 — Co-Optimization
+
+The optimization engine evaluates proposed changes against configured security, cost, functionality, output quality, reliability, and performance constraints.
+
+### Phase 7 — Remediation
+
+Patch generates reviewable code or configuration changes and presents them for developer approval.
+
+### Phase 8 — Execution
+
+Approved candidates are applied to isolated application revisions.
+
+### Phase 9 — Benchmarking
+
+Endurance executes the representative workload against each candidate and records actual results.
+
+### Phase 10 — Verification
+
+Candidate changes are evaluated through regression tests, security checks, output quality evaluation, performance benchmarks, and cost comparisons.
+
+### Phase 11 — Launch Decision
+
+Apollo evaluates the resulting evidence and generates a GO, HOLD, or NO-GO decision.
+
+### Phase 12 — Learning and Reporting
+
+Validated optimization strategies, failed experiments, performance measurements, and verification evidence are stored for future missions.
+
+---
+
+## Security, Performance and Cost Co-Optimization
+
+Security-constrained performance and cost optimization is the proposed central technical contribution of Endurance.
+
+Traditional security, performance, and cost optimization workflows frequently operate independently.
+
+Endurance aims to coordinate these objectives within a shared decision-making framework.
+
+Security agents identify vulnerabilities and required protections.
+
+Cost agents identify unnecessary operational expenses.
+
+Performance agents identify expensive computational workloads.
+
+Domain-specific agents evaluate the technical implications of proposed changes.
+
+The optimization engine evaluates candidate solutions based on:
+
+- Security requirements.
+- Operational cost.
+- Execution latency.
+- Throughput.
+- Memory consumption.
+- Functionality.
+- Output quality.
+- Reliability.
+- Implementation complexity.
+- Optimization overhead.
+- Verification evidence.
+
+### Optimization Objective
+
+For a workload W, a candidate configuration x, and a baseline configuration b:
+
+```text
+Minimize:
+
+    OperationalCostPerSuccessfulRequest(x, W)
+
+Subject to:
+
+    MandatorySecurityPolicies(x) = PASS
+
+    NoNewProhibitedSecurityFindings(x, b) = TRUE
+
+    P95Latency(x, W) <= MaximumAllowedLatency
+
+    OutputQuality(x, W) >= MinimumRequiredQuality
+
+    RegressionTests(x) = PASS
+
+    ErrorRate(x, W) <= MaximumAllowedErrorRate
+
+    PeakMemory(x, W) <= AvailableMemory
+
+    OptimizationOverhead <= MissionBudget
+```
+
+If performance is the primary objective, the objective function may instead minimize execution latency or maximize throughput while treating operational cost as a constraint.
+
+Optimization candidates may be evaluated using Pareto-based analysis when multiple objectives conflict.
+
+An optimization that reduces operational costs but introduces critical vulnerabilities, unacceptable quality degradation, or mandatory policy violations must be rejected.
+
+### Example Trade-Off
+
+- Kepler recommends replacing an expensive LLM with a lower-cost model.
+- Nova evaluates response quality.
+- Sentinel evaluates security implications.
+- Vector evaluates application behavior.
+- Helios evaluates execution latency.
+- Patch implements an approved candidate.
+- Endurance measures the resulting cost and performance.
+- Apollo determines whether the candidate satisfies configured policies.
+
+The optimization decision is based on measurable evidence rather than an arbitrary AI-generated score.
+
+---
+
+## Example Mission
+
 Consider an AI-powered application using:
+
 - FastAPI.
 - PostgreSQL.
 - AWS.
 - Vector embeddings.
 - An external LLM provider.
 - Retrieval-Augmented Generation.
-Endurance discovers the architecture and assembles Atlas, Sentinel, Kepler, Nova, Vector, Nimbus, Patch, and Apollo. Helios participates when a workload includes local inference or other measurable compute bottlenecks.
-Security Findings
-- Prompt injection allows unauthorized agent tool execution.
-- An expensive inference endpoint lacks rate limiting.
+- An optional PyTorch embedding model.
+
+Endurance discovers the architecture and assembles:
+
+**Atlas, Sentinel, Kepler, Nova, Helios, Vector, Nimbus, Patch, and Apollo.**
+
+### Security Findings
+
+- An AI workflow permits unauthorized tool execution.
+- An expensive inference endpoint lacks appropriate request limits.
 - Database permissions are unnecessarily broad.
 - Sensitive information is included in application logs.
-Performance Findings
-- The retrieval and generation pipeline performs avoidable serial operations.
-- Duplicate embedding work contributes to inference latency.
-- Runtime traces reveal repeated database queries and resource contention.
-- An optional locally hosted embedding model is a candidate for hardware-aware optimization.
-Cost Findings
+- Cached information is not adequately isolated between tenants.
+
+### Cost Findings
+
 - A premium LLM is used for simple classification tasks.
 - Identical documents are repeatedly embedded.
 - Redundant database queries occur on every request.
 - Cloud resources are overprovisioned.
 - Agent workflows perform unnecessary tool calls.
-Cross-Domain Analysis
-The agents discover that the unprotected inference endpoint creates both a security vulnerability and a financial denial-of-service risk.
+- Large amounts of repeated context are sent to the LLM.
 
-An attacker could generate excessive requests and increase operational expenses.
-Proposed Optimizations
-- Introduce authentication and rate limiting.
+### Performance Findings
+
+- Duplicate embedding computation increases response latency.
+- Repeated database operations slow request processing.
+- Some inference workloads may benefit from batch-size optimization.
+- The locally hosted embedding model may benefit from evaluated hardware-aware optimizations.
+- Unnecessary serial execution increases total request duration.
+
+### Cross-Domain Analysis
+
+The agents discover that an unprotected inference endpoint creates both a security risk and a potential financial denial-of-service risk.
+
+The system also identifies opportunities where reducing redundant computation may simultaneously reduce operational expenditure and improve latency.
+
+### Proposed Optimizations
+
+- Introduce authentication and appropriate request limits.
 - Implement per-user token and execution budgets.
 - Restrict database and agent permissions.
 - Introduce tenant-isolated embedding caching.
-- Route suitable tasks to lower-cost models.
+- Route suitable tasks to evaluated lower-cost models.
 - Eliminate redundant database queries.
+- Reduce duplicated prompt context.
+- Benchmark locally hosted model execution.
 - Optimize cloud resource allocation.
-- Remove sensitive information from logs.
-Proposed Execution Experiment
-The developer supplies an authorized, representative dataset, workload command, quality test, and budget. Endurance profiles a pinned baseline revision, creates isolated candidates for tenant-safe caching, deduplication, request budgets and validated model routing, and runs the same evaluation workload against each candidate.
+- Remove sensitive information from application logs.
 
-Candidates with lower cost but poorer answer quality, failed tenant-isolation tests, or other unacceptable regressions are rejected.
-Illustrative Mission Report
-The following hypothetical mission shows the intended output, not current results or a promised improvement. A representative workload of 1,000 successful requests is used for each configuration.
-Metric	Baseline	Candidate	Change
-Mean input tokens/request	8,000	5,000	37.5% reduction
-Mean LLM calls/request	4	2	50% reduction
-End-to-end latency (p95)	2,400 ms	1,600 ms	33.3% reduction
-Estimated total cost/1,000 requests	$4.00	$2.90	27.5% reduction
-Known critical findings in test scope	3	0	3 resolved in scope
-Regression tests passed	48/48	48/48	Preserved
-Task-quality score	0.91	0.91	Preserved
-Evaluated mandatory security policies	Failed	Passed	Passed
-Launch readiness	NO-GO	GO	Subject to scope and review
-Cost rows illustrate a rate-based estimate, including the relevant model and workload execution charges; an actual report must provide usage breakdown, documented pricing, location, measurement scope, and billing assumptions.
+### Experimental Evaluation
 
-Example economics: if the improvement saves $1.10 per 1,000 comparable requests and running the one-time Endurance mission costs $5, the projected break-even point is about 4,546 requests, assuming no additional recurring overhead. At 100,000 comparable requests, gross projected savings are $110 and net projected savings are $105 after this one-time mission cost. These are projections, not actual bills.
-Hardware Optimization Experiment
-A separate proposed benchmark will evaluate a small inference service on known CPU or GPU hardware.
-- Compare unmodified PyTorch eager mode, standard compilation, and Endurance-selected configurations.
-- Record warm-up and compilation costs separately from steady-state measurements.
-- Evaluate latency distributions, throughput, peak memory, numerical error, and task quality.
-- Test more than one input shape and batch size; report hardware and compiler versions.
-- Store validated execution plans and measure cache reuse versus search overhead.
-- Report no improvement when candidates lose to the best established baseline.
-Neither this workload nor the LLM example claims that Endurance has already achieved measurable savings. The goal of the first release is to produce this evidence on real authorized workloads.
-Mission Control
-Endurance introduces an interactive, space-inspired engineering dashboard featuring animated astronaut agents.
+Endurance evaluates the proposed changes against a versioned baseline using:
 
-Each astronaut represents an actual engineering agent performing security analysis, cost optimization, architecture discovery, remediation, or verification.
+- The same representative workload.
+- The same evaluation dataset.
+- Comparable hardware and runtime conditions.
+- Identical security acceptance criteria.
+- Identical correctness and quality requirements.
+- Documented pricing assumptions.
+
+### Illustrative Mission Report
+
+The following results are hypothetical examples of the intended reporting format.
+
+They do not represent current Endurance performance or experimental results.
+
+| Metric | Baseline | Optimized | Improvement |
+|---|---:|---:|---:|
+| Input Tokens per Request | 8,000 | 5,000 | 37.5% reduction |
+| LLM Calls per Request | 4 | 2 | 50% reduction |
+| Response Latency (p95) | 2,400 ms | 1,600 ms | 33.3% reduction |
+| Estimated Cost per 1,000 Requests | $4.00 | $2.90 | 27.5% reduction |
+| Critical Findings in Evaluated Scope | 3 | 0 | 3 resolved |
+| Regression Tests | 48/48 | 48/48 | Preserved |
+| Task Quality Score | 0.91 | 0.91 | Preserved |
+| Mandatory Security Policies | Failed | Passed | Passed |
+| Launch Status | NO-GO | GO | Verified within scope |
+
+Actual benchmark reports will include the underlying measurements, test conditions, pricing assumptions, and experimental limitations.
+
+---
+
+## Measuring Real Impact
+
+Endurance is designed around measurable engineering outcomes.
+
+| Objective | Metrics |
+|---|---|
+| Reduce LLM Expenditure | Input tokens, output tokens, model calls, cost per request |
+| Improve Application Performance | Latency, throughput, execution time, error rates |
+| Improve Model Inference | Samples per second, inference latency, compilation overhead |
+| Reduce Memory Consumption | Peak memory allocation, GPU memory consumption |
+| Reduce Infrastructure Costs | Compute hours, normalized resource expenditure |
+| Improve Security | Verified findings, severity, successfully remediated risks |
+| Preserve Functionality | Regression test results |
+| Preserve AI Quality | Task-specific evaluation metrics |
+| Reduce Optimization Overhead | Agent execution cost, search time, plan reuse |
+| Improve Reliability | Failure rate, retry rate, task completion rate |
+
+### Measured vs. Estimated Results
+
+Endurance distinguishes between different types of evidence.
+
+| Evidence Type | Description |
+|---|---|
+| Measured Usage | Directly observed resource consumption and execution behavior |
+| Measured Expenditure | Authorized billing or provider expenditure records attributable to the workload |
+| Estimated Expenditure | Measured or modeled usage multiplied by documented pricing assumptions |
+| Unknown | Insufficient evidence to establish reliable measurements |
+
+Endurance will not report estimated costs as actual billing results.
+
+It will not assume that lower memory consumption or faster execution automatically results in lower cloud expenditure.
+
+### Operational Savings
+
+```text
+Gross Savings =
+    Baseline Operational Cost
+    - Optimized Operational Cost
+
+Net Savings =
+    Gross Savings
+    - One-Time Optimization Cost
+    - Additional Recurring Optimization Costs
+```
+
+### Break-Even Workload
+
+```text
+Break-Even Requests =
+    One-Time Optimization Cost
+    /
+    Net Recurring Savings per Request
+```
+
+The break-even calculation applies when recurring savings per request are positive and workload and pricing assumptions are comparable.
+
+For example:
+
+- Baseline estimated cost per 1,000 requests: $4.00.
+- Optimized estimated cost per 1,000 requests: $2.90.
+- Gross savings per 1,000 requests: $1.10.
+- One-time Endurance mission cost: $5.00.
+
+Under these hypothetical assumptions, approximately 4,546 comparable requests would be required to recover the optimization cost.
+
+Endurance aims to optimize the cost of optimization itself.
+
+---
+
+## Benchmarking and Validation
+
+Benchmarking is a fundamental component of Endurance rather than an optional reporting feature.
+
+```mermaid
+flowchart LR
+    A["Baseline Application"] --> B["Execute Workload"]
+    B --> C["Measure Baseline"]
+
+    C --> D["Generate Candidate"]
+    D --> E["Apply Approved Change"]
+    E --> F["Execute Same Workload"]
+    F --> G["Measure Candidate"]
+
+    G --> H["Validate Correctness"]
+    H --> I["Validate Security"]
+    I --> J["Validate Quality"]
+    J --> K["Compare Performance & Cost"]
+
+    K --> L{"Requirements Satisfied?"}
+
+    L -->|Yes| M["Accept Optimization"]
+    L -->|No| N["Reject Candidate"]
+```
+
+### Baseline Configuration
+
+Every benchmark should record:
+
+- Repository revision.
+- Dependency versions.
+- Application configuration.
+- Hardware characteristics.
+- Runtime and compiler versions.
+- Workload dataset.
+- Concurrency settings.
+- Warm-up configuration.
+- Cache conditions.
+- Number of benchmark repetitions.
+- Test configuration.
+- Pricing assumptions.
+- Execution budgets.
+
+### Performance Measurement
+
+The benchmarking engine aims to measure:
+
+- Mean execution latency.
+- Median latency.
+- P95 latency.
+- Throughput.
+- Error rates.
+- CPU time.
+- Peak memory consumption.
+- GPU execution time.
+- GPU memory consumption.
+- Compilation overhead.
+- Optimization search overhead.
+
+Benchmark comparisons should include repeated measurements and report variability.
+
+Selecting only the fastest observed execution is not sufficient evidence of an improvement.
+
+### Machine Learning Validation
+
+For supported machine learning workloads:
+
+- Compare original and optimized model outputs.
+- Apply defined numerical tolerances.
+- Evaluate representative input distributions.
+- Measure task-specific quality.
+- Compare memory consumption and execution latency.
+- Record compilation and warm-up overhead.
+
+Candidate computational graph transformations must preserve required model behavior.
+
+### LLM Output Quality Validation
+
+For LLM-driven applications:
+
+- Evaluate representative tasks using versioned datasets.
+- Measure task-specific success criteria.
+- Evaluate response quality.
+- Verify relevant citation or retrieval requirements.
+- Test behavior under security policies.
+- Compare baseline and candidate configurations.
+
+Reducing cost or token consumption alone does not establish that an optimization is successful.
+
+### Optimization Acceptance Criteria
+
+An optimization candidate may be accepted when:
+
+- Mandatory regression tests pass.
+- Required security policies pass.
+- No prohibited security regressions are introduced.
+- Application functionality remains acceptable.
+- Required output quality thresholds are maintained.
+- Resource constraints are satisfied.
+- Performance requirements are met.
+- A measurable improvement exists.
+- Improvement exceeds measurement variability under the defined acceptance rule.
+- Optimization overhead does not outweigh expected operational benefits.
+
+If these conditions are not satisfied, the candidate must be rejected or marked as requiring further evidence.
+
+---
+
+## Mission Control
+
+Endurance introduces an interactive, space-inspired engineering dashboard featuring original astronaut agents.
+
+Each astronaut represents an actual engineering role performing architecture discovery, security analysis, performance optimization, cost analysis, remediation, or verification.
 
 Astronaut activities correspond to real execution events rather than decorative or simulated progress.
 
 The platform provides two complementary experiences.
-Mission Mode
-An interactive, space-inspired visualization featuring:
+
+### Mission Mode
+
+An interactive space-inspired experience featuring:
+
 - Animated astronaut agents.
 - Spacecraft subsystem visualization.
 - Real-time mission progress.
 - Agent collaboration.
 - Security alerts.
 - Resource consumption indicators.
-- Optimization progress.
+- Optimization activities.
+- Benchmark execution.
 - Launch readiness status.
-Engineering Mode
+
+### Engineering Mode
+
 A technical interface featuring:
+
 - Architecture graphs.
+- Computational graphs.
 - Security findings.
 - Cost breakdowns.
-- Resource consumption metrics.
+- Resource utilization metrics.
+- CPU and GPU performance measurements.
+- LLM token usage.
 - Agent execution logs.
 - Risk correlations.
+- Optimization candidates.
 - Proposed code changes.
-- Benchmark comparisons.
+- Before-and-after benchmark comparisons.
 - Verification evidence.
+- Mission budget consumption.
 - Policy evaluation results.
-The dashboard is an optional visualization layer. Endurance's core engineering capabilities remain accessible through its API, CLI, and developer integrations.
-Developer Interfaces
-Endurance is designed as developer infrastructure rather than a standalone web application.
-Interface	Purpose
-REST API	Programmatic access to security and optimization capabilities
-CLI	Local repository analysis and verification
-MCP Server	Integration with AI coding assistants
-Python SDK	Custom engineering automation
-GitHub Integration	Pull request security and cost analysis
-CI/CD Integration	Automated security and cost policy gates
-Mission Control	Interactive engineering dashboard
-Internal engineering contracts	First-party subsystem development and reviewed contributions
-Proposed CLI
-The initial interface is local-first. A repository, a runnable workload, and appropriate evaluation data are required to produce runtime measurements.
+
+Mission Control is an optional visualization layer.
+
+Endurance's core engineering capabilities remain accessible through its API, CLI, SDK, and developer integrations.
+
+---
+
+## Developer Interfaces
+
+Endurance is designed as developer infrastructure rather than only a standalone web application.
+
+| Interface | Purpose |
+|---|---|
+| REST API | Programmatic access to analysis, optimization, and verification |
+| CLI | Local repository analysis and workload benchmarking |
+| MCP Server | Integration with compatible AI coding assistants |
+| Python SDK | Custom engineering automation |
+| GitHub Integration | Repository analysis and reviewable optimization pull requests |
+| CI/CD Integration | Automated engineering policy and regression gates |
+| Mission Control | Interactive engineering dashboard |
+
+MCP, GitHub, and SDK interfaces are developer access mechanisms, not plugins extending the Endurance runtime.
+
+---
+
+## Proposed CLI
+
+```bash
 endurance init
+
 endurance discover --repo .
+
 endurance baseline --config endurance.yaml
+
 endurance analyze --focus security
+
 endurance analyze --focus cost
+
 endurance analyze --focus performance
+
 endurance preflight --crew auto
-endurance optimize --objective cost --max-analysis-cost 5
+
+endurance preflight --crew nova,helios,kepler
+
+endurance optimize --objective cost
+
+endurance optimize --objective performance
+
+endurance optimize --max-analysis-cost 5
+
 endurance repair --review
+
 endurance verify
+
 endurance report --format markdown
+
 endurance launch-check
-These commands are design examples, not installation or usage instructions for an existing release.
-Proposed Workload Configuration
-project: rag-service
+```
+
+These commands represent proposed interface designs and are not currently available installation or usage instructions.
+
+### Proposed Mission Configuration
+
+```yaml
+project: rag-inference-service
+
 repository: .
+
+mission:
+  crew: auto
+
 workload:
-  command: ["python", "-m", "benchmarks.run"]
+  command:
+    - python
+    - -m
+    - benchmarks.run
+
   evaluation_dataset: benchmarks/eval.jsonl
   requests: 1000
   concurrency: 4
   warmup_requests: 20
   repeats: 3
+
 objectives:
   primary: cost_per_successful_request
   max_p95_latency_ms: 2000
   min_task_quality: 0.90
   min_relative_improvement: 0.05
+
 policies:
   require_regression_tests: true
   prohibit_new_high_severity_findings: true
   require_no_unresolved_critical_findings: true
   require_human_approval: true
+
 budgets:
   max_analysis_cost_usd: 5
   max_runtime_minutes: 30
   max_candidates: 8
+
 execution:
   mode: isolated
   authorized: true
   network: restricted
-The configuration illustrates expected inputs and constraints. In practice, application credentials are supplied through authorized secret management and are not committed to the repository. Unsupported workload configurations will produce an explanatory error or HOLD rather than fictitious measurements.
-Proposed REST API
-Method / Route	Purpose
-POST /v1/projects	Register an authorized repository
-POST /v1/missions	Create a bounded analysis and optimization mission
-GET /v1/missions/:id	Read mission state and summaries
-GET /v1/missions/:id/graph	Retrieve architecture and evidence relationships
-GET /v1/missions/:id/findings	Retrieve security, performance, and cost findings
-GET /v1/missions/:id/candidates	Read candidate changes and evaluation status
-POST /v1/missions/:id/candidates/:id/approve	Approve a scoped candidate for isolated execution
-GET /v1/missions/:id/benchmarks	Retrieve comparable benchmark results
-GET /v1/missions/:id/report	Retrieve evidence-backed results
-POST /v1/missions/:id/cancel	Cancel queued or running work
-GET /v1/missions/:id/events	Stream authorized mission events
-All routes are proposed. Production endpoints require authentication, project-level authorization, tenant isolation, input validation, and appropriate resource limits.
-Proposed Python SDK
+```
+
+Application credentials must be handled through authorized secret-management mechanisms rather than committed to repository configuration files.
+
+---
+
+## Proposed REST API
+
+| Method | Endpoint | Responsibility |
+|---|---|---|
+| POST | /v1/projects | Register an authorized project |
+| POST | /v1/missions | Create an optimization mission |
+| GET | /v1/missions/{id} | Retrieve mission state |
+| GET | /v1/missions/{id}/graph | Retrieve architecture information |
+| GET | /v1/missions/{id}/findings | Retrieve structured findings |
+| GET | /v1/missions/{id}/candidates | Retrieve optimization candidates |
+| POST | /v1/missions/{id}/candidates/{candidate_id}/approve | Approve scoped candidate execution |
+| GET | /v1/missions/{id}/benchmarks | Retrieve benchmark measurements |
+| GET | /v1/missions/{id}/report | Retrieve optimization report |
+| GET | /v1/missions/{id}/events | Stream authorized mission events |
+| POST | /v1/missions/{id}/cancel | Cancel an active mission |
+
+Production interfaces will require authentication, authorization, input validation, project isolation, and resource controls.
+
+---
+
+## Proposed Python SDK
+
+```python
 from endurance import Endurance
 
-client = Endurance(api_key="YOUR_API_KEY")
+client = Endurance(
+    api_key="YOUR_API_KEY"
+)
 
 mission = client.missions.create(
     repository="https://github.com/user/project",
     revision="commit_sha",
     workload="endurance.yaml",
     crew="auto",
-    objectives=["security", "cost", "performance"],
+    objectives=[
+        "security",
+        "cost",
+        "performance"
+    ],
     constraints={
         "max_analysis_cost_usd": 5,
         "max_p95_latency_ms": 2000,
         "min_task_quality": 0.90,
-        "require_approval": True,
-    },
+        "require_approval": True
+    }
 )
 
 result = client.missions.get(mission.id)
+
 print(result.status)
-print(result.findings)
-print(result.candidates)
+print(result.security_findings)
+print(result.performance_findings)
+print(result.cost_estimates)
+print(result.optimization_candidates)
 print(result.benchmark_results)
 print(result.verification_evidence)
-The developer must review any candidate and approve it through the appropriate interface. A waiting mission may pause for approval or missing evidence.
+```
 
-These interfaces represent proposed designs and are not currently available installation or usage instructions.
-What Makes Endurance Different?
-Endurance is designed to complement existing security scanners, cost-management platforms, observability tools, and developer assistants rather than replace them.
+These interfaces represent proposed designs rather than currently implemented functionality.
 
-Its proposed differentiators include:
-- Security and cost optimization within a unified engineering framework.
+---
+
+## What Makes Endurance Different?
+
+Endurance is designed to complement existing security scanners, observability platforms, cost-management tools, compiler infrastructure, and AI coding assistants.
+
+It does not aim to replace foundational language models or software development assistants.
+
+### AI Coding Assistants vs. Endurance
+
+| AI Coding Assistants | Endurance |
+|---|---|
+| Generate and modify source code | Analyze and optimize application execution |
+| Suggest potential improvements | Execute and benchmark optimization candidates |
+| Assist with development | Evaluate measurable engineering efficiency |
+| Explain code behavior | Measure actual workload behavior |
+| Focus on developer productivity | Focus on security, performance, cost, and reliability |
+| Generate candidate solutions | Verify whether candidate solutions are beneficial |
+
+Existing coding assistants may use profiling and testing tools. Endurance's proposed distinction is providing a persistent, structured, measurement-driven optimization and verification workflow.
+
+### Proposed Differentiators
+
+- Security, performance, and cost optimization within a unified engineering framework.
 - Architecture-aware analysis rather than isolated file scanning.
+- Shared architecture and evidence graphs.
 - Dynamic assembly of specialized engineering agents.
+- Native first-party optimization subsystems.
 - Cross-domain security and financial risk correlation.
 - Security-constrained cost optimization.
 - Cost-aware security remediation.
+- Hardware-aware execution optimization.
+- Computational graph transformations.
+- Intelligent LLM workflow optimization.
 - Collaborative agent decision-making.
 - Evidence-based automated remediation.
-- Before-and-after security and cost benchmarking.
+- Before-and-after performance and cost benchmarking.
+- Correctness and output quality validation.
+- Optimization plan caching.
+- Net savings and optimization overhead analysis.
 - Deterministic launch readiness policies.
-- First-party native engineering subsystems and a unified evidence model.
 - API-first developer infrastructure.
 - Interactive astronaut-based engineering visualization.
-- Open-source collaboration through reviewed contributions to the core codebase.
-- Hardware-aware graph and runtime optimization with reproducible baseline comparisons.
-- Explicit accounting for the cost of optimization, including failed candidate evaluations.
-The novelty and effectiveness of these contributions remain subject to literature review, competitor analysis, and experimental evaluation.
-Research & Technical Contributions
-Endurance aims to investigate architecture-aware, multi-agent approaches to software security and cost optimization.
-Security-Constrained Performance and Cost Co-Optimization
-For a fixed workload W, define candidate configuration x and baseline b. Endurance plans to minimize measured or defensibly estimated operating cost per successful quality-passing request, while satisfying explicit performance, security, correctness and reliability constraints.
-Minimize:  cost_per_successful_request(x, W)
-Subject to:
-    mandatory_security_policies(x) = PASS
-    no_new_prohibited_security_findings(x, b) = TRUE
-    p95_latency(x, W) <= configured_latency_limit
-    quality(x, W) >= configured_quality_threshold
-    regression_tests(x) = PASS
-    error_rate(x, W) <= configured_error_limit
-    peak_memory(x, W) <= available_memory
-    analysis_overhead <= mission_budget
-If latency is the primary objective, latency becomes the minimized quantity and operating cost becomes a constraint. Quality and correctness measures depend on the workload.
 
-The engine may maintain a Pareto frontier of feasible candidates across cost, latency, throughput, memory, and overhead, then rank them according to the developer's selected objective. Heuristics can prune expensive experiments, but cannot substitute estimated metrics for measured acceptance evidence. Security risk is represented through verified findings and configured policies, not an arbitrary LLM-generated security score.
-Hardware-Aware Strategy Search and Plan Reuse
-Investigate how measured graph statistics and hardware properties can guide selection of execution plans without excessive search overhead.
+The novelty and effectiveness of these contributions remain subject to literature review, competitor analysis, implementation, and experimental evaluation.
 
-Proposed research questions:
-- Can limited profiling help identify configurations worth benchmarking?
-- Can cached plans reduce repeated search cost while preserving correctness across compatible workloads?
-- Does graph-aware strategy ranking improve outcomes relative to a fixed configuration and established compiler baselines?
-- When does analysis, compilation, or cache maintenance cost outweigh the expected application-level gain?
-Plans must have an explicit validity scope. A cache hit is a reusable strategy, not permission to reuse outputs or another tenant's data. Changed hardware, input shape, model/compiler/runtime version, precision, or applicable policies may require invalidation and revalidation.
-Architecture-Aware Risk Correlation
+---
+
+## Research and Technical Contributions
+
+Endurance aims to investigate architecture-aware, multi-agent, measurement-driven approaches to software security, computational optimization, and operational cost reduction.
+
+### 1. Security-Constrained Cost and Performance Optimization
+
+Investigate whether software systems can be optimized for operational expenditure and execution performance while satisfying mandatory security, functionality, reliability, and output quality constraints.
+
+Research areas:
+
+- Constrained optimization.
+- Multi-objective optimization.
+- Candidate ranking.
+- Pareto frontier analysis.
+- Security and performance trade-offs.
+- Cost-aware remediation.
+
+### 2. Architecture-Aware Risk Correlation
+
 Investigate whether shared architecture graphs improve the identification of vulnerabilities and cost inefficiencies that span multiple software components.
-Collaborative Multi-Agent Optimization
-Investigate whether specialized agents collaborating through shared context produce better feasible optimization outcomes than independent agents or a single general-purpose agent.
-Dynamic Crew Selection
-Investigate whether selecting only relevant engineering agents reduces execution costs while maintaining analysis quality.
-Verified Remediation
-Investigate whether automated code and configuration changes can reduce operational expenses without introducing security, performance, or functionality regressions.
-Evidence-Driven Candidate Ranking
-Investigate whether a bounded, measurement-driven search selects better feasible candidates than one-shot model recommendations or fixed heuristics. Evaluate candidate acceptance, relative improvement, experiment count, and net cost, including rejected candidates.
-Cost-Aware Agent Execution
-Endurance should also optimize its own execution costs.
+
+Research areas:
+
+- Graph-based dependency analysis.
+- Cross-domain finding correlation.
+- Trust boundary analysis.
+- Architecture-aware root cause identification.
+- Evidence provenance.
+
+### 3. Collaborative Multi-Agent Optimization
+
+Investigate whether specialized engineering agents collaborating through shared architecture and evidence context produce better feasible optimization outcomes than independent agents or a single general-purpose agent.
+
+Evaluation should account for both improvement quality and agent execution overhead.
+
+### 4. Dynamic Crew Selection
+
+Investigate whether activating only relevant engineering specialists reduces agent execution costs while maintaining analysis quality.
+
+Potential approaches:
+
+- Architecture-based agent selection.
+- Workload classification.
+- Budget-aware scheduling.
+- Dynamic task allocation.
+- Early termination when sufficient evidence is available.
+
+### 5. Hardware-Aware Computational Optimization
+
+Investigate whether runtime profiling and hardware characteristics can guide computational graph optimization and workload execution strategy selection.
+
+Research areas:
+
+- Computational graph analysis.
+- Operator fusion.
+- Dead-code elimination.
+- Memory-performance trade-offs.
+- Hardware-aware cost models.
+- Execution strategy search.
+- Compilation overhead evaluation.
+
+Endurance's optimization results will be compared against established runtime and compiler baselines.
+
+### 6. Intelligent Execution Plan Caching
+
+Investigate whether validated execution strategies can be reused across compatible workloads to reduce repeated profiling, planning, compilation, and optimization search overhead.
+
+Research areas:
+
+- Graph fingerprinting.
+- Hardware-aware cache keys.
+- Plan compatibility.
+- Cache invalidation.
+- Strategy reuse.
+- Workload-aware plan selection.
+
+### 7. LLM Workflow Optimization
+
+Investigate whether redundant LLM calls, unnecessary context, inefficient model routing, and avoidable agent operations can be reduced without sacrificing application quality.
+
+Research areas:
+
+- Token efficiency.
+- Model selection.
+- Context optimization.
+- Semantic and deterministic caching.
+- Agent workflow analysis.
+- Quality-constrained optimization.
+
+### 8. Verified Automated Remediation
+
+Investigate whether automated code and configuration changes can reduce operational expenses or improve performance without introducing security, quality, or functionality regressions.
+
+Research areas:
+
+- Evidence-backed candidate generation.
+- Regression testing.
+- Security re-evaluation.
+- Automated correctness verification.
+- Benchmark-driven candidate acceptance.
+
+### 9. Cost-Aware Agent Execution
+
+Endurance should optimize the cost of its own execution.
 
 Potential approaches include:
+
 - Dynamic agent selection.
 - Intelligent model routing.
 - Shared context and evidence caching.
 - Duplicate finding elimination.
 - Tool-first analysis.
 - Token and execution budgets.
-- Early termination when sufficient evidence is available.
-- Reusing previous analysis results where appropriate.
-Benchmarking & Evaluation
-Endurance aims to provide reproducible benchmarks using authorized applications with known vulnerabilities and resource inefficiencies.
+- Bounded candidate search.
+- Early termination.
+- Previous analysis reuse.
+- Optimization break-even estimation.
+
+### 10. Adaptive Optimization
+
+Future research may investigate whether historical benchmark results can improve subsequent optimization decisions.
+
+Potential approaches include:
+
+- Adaptive heuristic search.
+- Predictive cost modeling.
+- Reinforcement learning-based strategy selection.
+- Workload-aware recommendation systems.
+- Continuous profiling feedback.
+- Historical execution plan evaluation.
+
+These research directions will be evaluated against simpler deterministic methods before introducing additional machine learning complexity.
+
+---
+
+## Benchmarking and Evaluation
+
+Endurance aims to provide reproducible benchmarks using authorized applications containing known vulnerabilities, computational bottlenecks, and resource inefficiencies.
+
+### Proposed Baselines
 
 The evaluation framework will compare:
+
+- Original unoptimized applications.
 - Traditional standalone security tools.
-- Traditional standalone cost optimization tools.
+- Conventional caching and cost optimization techniques.
 - Independent security and cost agents.
 - Single-agent optimization systems.
 - Endurance's collaborative multi-agent architecture.
-Ablation studies will evaluate the impact of architecture graphs, agent collaboration, dynamic crew selection, and verification.
-Initial Benchmark Suite
-Workload	Baselines	Evaluation
-RAG or agentic API with injected inefficiencies	Original revision, deterministic caching/deduplication, single-agent optimization	Actual usage, estimated or billed cost, latency, task quality, tenant isolation
-Python backend with repeatable database workload	Original service, conventional query/caching configuration	Query count, p95 latency, throughput, error rate, regression tests
-Small PyTorch inference application	Eager execution, standard compilation, fixed configuration	CPU/GPU time, peak memory, throughput, model equivalence, compile and search overhead
-Authorized application with seeded vulnerabilities	Established security tools and labeled expected findings	Precision, recall, remediation verification, new findings
-Mixed security-cost scenario	Independent security and cost approaches, single-agent approach	Feasibility, net savings, preserved quality, policy outcomes
-The first public milestone targets one RAG/backend workload end to end before adding GPU and distributed workloads.
-Experimental Protocol
-- Freeze source revisions, test data, pricing snapshots, dependencies, and hardware specifications.
-- Use the same workload mix, concurrency, hardware and success criteria for baseline and candidate runs.
-- Separate warm-up, compilation, and one-time analysis cost from steady-state execution; report cache conditions.
-- Repeat experiments and report sample counts, uncertainty or variation, latency distributions, and failures.
-- Use held-out, representative cases where tuning or model routing may otherwise overfit the evaluation dataset.
-- Compare against strong deterministic and standard-tool baselines, not only against deliberately inefficient applications.
-- Publish negative results and rejected candidates; never hide added costs or quality regressions.
-- Distinguish actual measured usage, estimated bills, authorized billed spend, and unknown data in every result.
-- Record the cost of failed optimization attempts, agent calls and benchmark runs in the net-savings calculation.
-Evaluation Metrics
-Metric	Purpose
-Vulnerability Detection Precision	Measure the accuracy of security findings
-Vulnerability Detection Recall	Measure coverage of known vulnerabilities
-False Positive Rate	Measure unnecessary or incorrect findings
-Verified Remediation Rate	Measure successfully resolved findings
-Security Regression Rate	Detect vulnerabilities introduced by optimization
-Operational Cost Reduction	Measure or estimate verified financial savings
-Resource Utilization	Measure compute, memory, storage, and network usage
-Performance Impact	Measure p50/p95 latency, throughput, errors and variation
-GPU and Memory Efficiency	Compare device time, peak allocated memory and utilization
-Quality Preservation	Compare task-specific held-out quality measures or model numerical equivalence
-Compilation and Search Overhead	Measure one-time costs separately from steady-state behavior
-Plan Reuse	Measure validated cache hits, invalidation and avoided strategy-search work
-Break-Even Workload	Estimate workload required to recover optimization overhead
-Functionality Preservation	Verify that application behavior remains acceptable
-Agent Execution Cost	Measure LLM and tool execution expenses
-Optimization Runtime	Measure analysis and remediation duration
-Net Financial Savings	Account for operational savings and optimization overhead
-Benchmark configurations, workload assumptions, pricing information, evaluation scripts, and experimental limitations will be documented to support reproducibility.
+- Standard PyTorch eager execution.
+- Standard PyTorch compilation.
+- Fixed hardware and workload configurations.
+
+### Proposed Benchmark Workloads
+
+| Workload | Evaluation Focus |
+|---|---|
+| RAG Application | Token efficiency, latency, retrieval cost, answer quality |
+| Agentic Workflow | Tool calls, execution loops, resource budgets |
+| Backend API | Database queries, caching, latency, security |
+| PyTorch Inference Service | GPU memory, throughput, latency, numerical correctness |
+| Cloud-Hosted Application | Compute utilization, estimated infrastructure expenditure |
+| Data Processing Pipeline | Execution time, distributed resource consumption |
+| Authorized Vulnerable Application | Security detection and verified remediation |
+
+### Experimental Protocol
+
+- Freeze repository revisions and dependency versions.
+- Record test hardware and runtime configurations.
+- Use representative workloads and quality evaluation data.
+- Compare baseline and candidate workloads under comparable conditions.
+- Separate compilation and warm-up costs from steady-state measurements.
+- Repeat experiments to account for measurement variability.
+- Document pricing sources and assumptions.
+- Evaluate security and correctness before accepting changes.
+- Calculate the cost of agent execution and benchmarking.
+- Report failed experiments and rejected candidates.
+- Publish reproducible benchmark scripts and experimental limitations.
+
+### Proposed Ablation Studies
+
+Evaluate the impact of individual architectural components by comparing configurations with and without:
+
+- Shared architecture graphs.
+- Cross-agent collaboration.
+- Dynamic crew selection.
+- Runtime profiling.
+- Optimization plan caching.
+- Candidate ranking.
+- Automated validation.
+- Hardware-aware decision-making.
+- Cost-aware agent scheduling.
+
+### Evaluation Metrics
+
+| Metric | Purpose |
+|---|---|
+| Vulnerability Detection Precision | Measure accuracy of security findings |
+| Vulnerability Detection Recall | Measure coverage of known vulnerabilities |
+| False Positive Rate | Measure unnecessary findings |
+| Verified Remediation Rate | Measure successfully resolved findings |
+| Security Regression Rate | Detect vulnerabilities introduced by optimization |
+| Operational Cost Reduction | Measure or estimate financial savings |
+| Net Financial Savings | Account for optimization expenditure |
+| Token Reduction | Measure changes in LLM token consumption |
+| LLM Calls per Request | Measure redundant inference reduction |
+| Execution Latency | Measure application response time |
+| P95 Latency | Measure higher-percentile response behavior |
+| Throughput | Measure completed operations per time unit |
+| Memory Consumption | Measure peak application and GPU memory |
+| Functionality Preservation | Verify acceptable application behavior |
+| Output Quality | Measure task-specific AI quality |
+| Agent Execution Cost | Measure optimization agent expenditure |
+| Compilation Overhead | Measure one-time compilation expenses |
+| Optimization Runtime | Measure optimization duration |
+| Plan Cache Reuse | Measure validated execution strategy reuse |
+| Break-Even Workload | Estimate when optimization overhead is recovered |
 
 No experimental performance or research results are claimed at the current development stage.
-Minimum Viable Product
-The first implementation must prove that Endurance can produce a useful, evidence-backed improvement, not merely assemble a large crew or render a dashboard.
-MVP Input
-- One authorized Python/FastAPI repository containing a supported LLM-driven workflow.
-- A runnable, isolated test command and a representative evaluation dataset.
-- An explicit performance or cost objective, quality requirements, security policies, and analysis budget.
-- Authorized runtime telemetry and optional documented provider pricing.
-MVP Workflow
-1. Atlas discovers the basic application structure and instrumented request path.
-2. Endurance runs the baseline workload and records actual token counts, calls, latency, errors, and evaluation quality.
-3. Sentinel performs native security checks in the defined scope.
-4. Kepler and Nova identify redundant calls and repeated work; rank a small number of candidates.
-5. Patch generates a reviewable change, such as safe context deduplication or tenant-scoped caching.
-6. The approved change runs in an isolated copy with the same test workload.
-7. Apollo accepts only candidates satisfying deterministic policy and improvement criteria.
-8. The CLI produces a reproducible evidence report with baseline, candidate, limitations, cost, overhead, and accept/reject status.
-MVP Exit Criteria
-- Repeated baseline and candidate benchmarks can be reproduced from versioned configuration.
-- At least one authorized benchmark scenario demonstrates an improvement larger than measurement variability while meeting its quality and security constraints.
-- The system correctly rejects at least one faster or cheaper candidate that fails a quality or security policy.
-- Unit-cost and net-savings calculations distinguish measured quantities from estimates.
-- Developers can inspect the evidence, reproduce the test, and manually approve or reject proposed code changes.
-There is no fixed promised savings percentage. If evidence shows no benefit, the mission reports no verified improvement.
-Proposed Technology Stack
-Category	Technologies
-Languages	Python, TypeScript, SQL
-Backend	FastAPI, Pydantic, SQLAlchemy, Alembic
-Agent Orchestration	Native Python state machine, task graph and bounded agent logic
-AI Models	Configurable LLM providers, open-weight models
-Architecture Intelligence	Tree-sitter, AST, NetworkX
-Optimization Engine	Native candidate ranking, constrained search, optional OR-Tools for experiments
-Model and Runtime Profiling	PyTorch, PyTorch FX, CUDA events, Python profiling, standard compilation baselines
-Security Analysis	Native rule and finding pipeline; OSV vulnerability data; Semgrep, Gitleaks, Trivy as optional comparison tools
-API Security Evaluation	Authorized test fixtures; OWASP ZAP and Schemathesis as optional validation/comparison tools
-AI Security Evaluation	Native scoped policy checks; Promptfoo and Garak as optional evaluation tools
-AI Evaluation	Ragas, custom evaluation pipelines
-LLM Cost Intelligence	Native instrumented request tracking and cost calculation, provider usage records, OpenTelemetry
-Infrastructure Security	Native configuration checks, Terraform fixtures, optional Checkov comparison
-Cloud Cost Intelligence	Native cost model, authorized AWS pricing and billing data, optional Infracost comparison
-Data Engineering	Python, SQL, DuckDB; Apache Spark only when data scale justifies it
-Database Analysis	PostgreSQL EXPLAIN, query profiling
-Performance Benchmarking	k6, Pytest
-Policy Engine	Native deterministic acceptance rules; optional Open Policy Agent integration for later policy interoperability
-Database	PostgreSQL
-Distributed Execution	Initially local controlled jobs; Redis and Celery when worker scheduling and scale justify them
-Real-Time Events	WebSockets, Server-Sent Events
-Execution Isolation	Hardened Docker environments, stronger isolation for untrusted workloads
-Observability	OpenTelemetry, Prometheus, Grafana
-Frontend	Next.js, React, Tailwind CSS
-Animations	Rive, Motion (optional after the evidence workflow is working)
-Architecture Visualization	React Flow
-CLI	Typer, Rich
-AI Integration	Model Context Protocol
-Infrastructure	Docker, AWS
-CI/CD	GitHub Actions
-The technology stack is provisional and will evolve according to implementation requirements and experimental results. The initial vertical slice should avoid unnecessary distributed infrastructure and UI dependencies. Building from scratch means owning the core engineering and decision logic, not reimplementing established database engines, numerical runtimes, web frameworks, or cryptography.
-Proposed Repository Structure
+
+---
+
+## Proposed Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, TypeScript, SQL |
+| Backend | FastAPI, Pydantic, SQLAlchemy, Alembic |
+| Agent Orchestration | Native Python state machine and task graph |
+| AI Models | Configurable LLM providers and open-weight models |
+| Architecture Intelligence | Tree-sitter, Python AST, NetworkX |
+| Optimization Algorithms | Native constrained optimization and heuristic search |
+| Mathematical Optimization | Optional Google OR-Tools for experiments |
+| Computational Graphs | PyTorch FX |
+| Machine Learning | PyTorch |
+| Hardware Profiling | CUDA events, PyTorch Profiler, Python profiling |
+| Security Analysis | Native security rules and evidence pipeline |
+| Vulnerability Data | OSV and documented vulnerability sources |
+| Security Comparison | Semgrep, Gitleaks, Trivy |
+| API Testing | Pytest, Schemathesis, authorized test fixtures |
+| AI Security Evaluation | Native scoped policy checks and optional benchmark tools |
+| AI Output Evaluation | Custom evaluation pipelines, optional Ragas |
+| LLM Cost Intelligence | Native request instrumentation and provider usage records |
+| Infrastructure Analysis | Native configuration analysis and Terraform fixtures |
+| Cloud Cost Intelligence | AWS pricing and authorized billing information |
+| Database Analysis | PostgreSQL EXPLAIN and query profiling |
+| Data Analytics | Python, SQL, DuckDB |
+| Distributed Data Processing | Apache Kafka and Spark when required |
+| Performance Benchmarking | k6, Pytest and custom benchmark harnesses |
+| Policy Engine | Native deterministic policy evaluation |
+| Database | PostgreSQL |
+| Caching | Redis |
+| Distributed Execution | Celery and Redis when required |
+| Real-Time Events | WebSockets, Server-Sent Events |
+| Execution Isolation | Hardened Docker environments and stronger isolation for untrusted workloads |
+| Observability | OpenTelemetry, Prometheus, Grafana |
+| Frontend | Next.js, React, TypeScript, Tailwind CSS |
+| Animations | Rive, Motion |
+| Architecture Visualization | React Flow |
+| CLI | Typer, Rich |
+| AI Integration | Model Context Protocol |
+| Artifact Storage | AWS S3 |
+| Infrastructure | Docker, AWS |
+| CI/CD | GitHub Actions |
+| Testing | Pytest |
+
+The technology stack is provisional and will evolve according to implementation requirements and experimental results.
+
+Endurance will implement its fundamental engineering and optimization logic from scratch while using established libraries and frameworks where appropriate.
+
+External engineering tools may serve as controlled analysis tools, validation mechanisms, or experimental comparison baselines. They will not replace the core Endurance optimization and verification logic.
+
+---
+
+## Repository Structure
+
+```text
 Endurance/
+│
 ├── endurance/
-│   ├── api/                  # REST interfaces and schemas
-│   ├── core/                 # Shared types, configuration, policies
-│   ├── missions/             # Mission state machine and lifecycle
-│   ├── architecture/         # Discovery and evidence graph
-│   ├── crew/                 # First-party agent roles and selection
+│   │
+│   ├── api/
+│   │   ├── routes/
+│   │   ├── schemas/
+│   │   └── middleware/
+│   │
+│   ├── core/
+│   │   ├── config/
+│   │   ├── contracts/
+│   │   ├── exceptions/
+│   │   └── utilities/
+│   │
+│   ├── missions/
+│   │   ├── state/
+│   │   ├── scheduler/
+│   │   ├── lifecycle/
+│   │   └── budgets/
+│   │
+│   ├── architecture/
+│   │   ├── discovery/
+│   │   ├── graph/
+│   │   └── dependency_analysis/
+│   │
+│   ├── crew/
+│   │   ├── atlas/
+│   │   ├── sentinel/
+│   │   ├── kepler/
+│   │   ├── nova/
+│   │   ├── helios/
+│   │   ├── vector/
+│   │   ├── nimbus/
+│   │   ├── patch/
+│   │   └── apollo/
+│   │
 │   ├── engines/
-│   │   ├── security/         # Native security rules and correlation
-│   │   ├── llm/              # LLM workload measurement and candidates
-│   │   ├── performance/      # Runtime profiling and graph transforms
-│   │   ├── cost/             # Usage attribution and pricing
-│   │   └── optimization/     # Constrained search and plan cache
-│   ├── execution/            # Isolated worker jobs and artifacts
-│   ├── benchmarking/         # Reproducible baseline/candidate runs
-│   ├── validation/           # Correctness, quality, security gates
-│   ├── evidence/             # Evidence records and comparisons
-│   ├── policy/               # Deterministic launch decisions
-│   ├── persistence/          # Database models and repositories
-│   └── cli/                  # Developer commands
-├── frontend/                 # Optional Mission Control dashboard
-├── sdk/                      # Public developer SDK
-├── benchmarks/               # Versioned workloads and datasets
-├── experiments/              # Experimental evaluation and ablations
+│   │   ├── security/
+│   │   ├── llm/
+│   │   ├── performance/
+│   │   ├── cost/
+│   │   └── optimization/
+│   │
+│   ├── execution/
+│   │   ├── workers/
+│   │   ├── isolation/
+│   │   └── artifacts/
+│   │
+│   ├── benchmarking/
+│   │   ├── baseline/
+│   │   ├── workloads/
+│   │   └── comparison/
+│   │
+│   ├── validation/
+│   │   ├── correctness/
+│   │   ├── security/
+│   │   └── quality/
+│   │
+│   ├── evidence/
+│   ├── analytics/
+│   ├── policy/
+│   ├── persistence/
+│   └── cli/
+│
+├── frontend/
+│   ├── mission-control/
+│   ├── engineering-dashboard/
+│   ├── components/
+│   └── visualizations/
+│
+├── sdk/
+│
+├── benchmarks/
+│   ├── rag/
+│   ├── backend/
+│   ├── inference/
+│   ├── security/
+│   └── results/
+│
+├── experiments/
+│   ├── agent-collaboration/
+│   ├── graph-optimization/
+│   ├── strategy-search/
+│   └── ablation-studies/
+│
 ├── tests/
 │   ├── unit/
 │   ├── integration/
 │   └── regression/
+│
 ├── infrastructure/
+├── scripts/
 ├── docs/
 ├── README.md
-└── LICENSE                   # To be selected
-This is a proposed structure rather than an inventory of existing files. All internal components are part of the same source project.
-Security & Trust Model
+└── LICENSE
+```
+
+The repository structure represents the proposed organization and may evolve during development.
+
+---
+
+## Security and Trust Model
+
 As an engineering platform with access to repositories, infrastructure configurations, and execution tools, Endurance itself must be secure by design.
 
 Endurance follows these principles:
+
 - Treat repository content, documents, logs, and tool outputs as untrusted data rather than agent instructions.
 - Defend against direct and indirect prompt injection targeting its own agents.
 - Use least-privilege credentials.
 - Prefer read-only access by default.
+- Enforce project-level authorization.
 - Restrict agent tool permissions.
 - Isolate untrusted code execution.
-- Restrict filesystem and network access; prevent untrusted code from accessing host credentials, metadata endpoints, or other tenants' workloads.
-- Use isolated repository snapshots, bounded job resources, approved tool schemas, auditable network permissions, and explicit authorization for test targets.
-- Keep tenant identities and cache keys scoped; never allow private evidence from one project to leak into another project's model context.
+- Restrict filesystem and network access.
+- Prevent access to host credentials from untrusted workloads.
+- Enforce tenant isolation.
 - Prevent unauthorized infrastructure modifications.
 - Avoid transmitting sensitive credentials to model providers.
 - Require human approval for sensitive operations.
 - Enforce execution, token, and monetary budgets.
 - Maintain auditable execution records.
 - Redact sensitive information from generated reports.
-- Perform security testing only on authorized systems.
+- Perform security testing only on explicitly authorized systems.
+- Prevent cross-tenant cache leakage.
+- Invalidate incompatible optimization plans.
 - Never remove mandatory security protections solely to reduce operational costs.
-Native Architecture and Contribution Model
-Endurance is explicitly not a plugin-based architecture. No previous security or compiler project will be attached as an independent extension, and third-party code will not be dynamically loaded into mission execution.
+- Never accept unverified application modifications as safe optimizations.
 
-The system is being constructed from scratch as a unified codebase with well-defined internal module boundaries.
+Untrusted third-party workload execution may require stronger isolation than ordinary Docker containers.
 
-New capabilities will be implemented by extending maintained first-party components:
-- Technology detection and architecture discovery rules.
-- Native security analysis and finding correlation.
-- Runtime profiling and cost attribution.
-- Domain-specific engineering roles.
-- Candidate generation, ranking and optimization strategies.
-- Workload isolation, remediation and verification.
-- Deterministic policies and evidence schemas.
-Each new domain requires scoped unit and integration tests, representative benchmark workloads, documented supported versions, and review of execution privileges. Potential future domains include Kubernetes, Kafka, Spark, Cassandra, TensorFlow, Node.js, Rust, Go, mobile applications, blockchain, and high-performance computing.
+---
 
-Common engineering interfaces are for internal maintainability and reuse, not a public plugin ecosystem.
-Development Roadmap
-All milestones below are planned; completion requires actual implementation and tests.
-Phase 0 — Define the First Reproducible Experiment
-- [ ] Select one representative RAG/backend application and authorized dataset.
-- [ ] Define correctness, quality, latency, security, and cost acceptance criteria.
-- [ ] Establish a baseline workload, environment lock, test suite, and metrics schema.
-- [ ] Define the threat model and execution authorization boundaries.
-Phase 1 — Mission Foundation and Baseline Evidence
-- [ ] Core Python API and local CLI.
-- [ ] Mission state machine, execution budgets, and traceable job IDs.
-- [ ] Atlas architecture discovery with a versioned evidence graph.
-- [ ] Isolated workload execution and resource limits.
-- [ ] Token, call, latency, error and quality measurement.
-- [ ] Reproducible baseline storage and reporting.
-Phase 2 — LLM and Backend Cost Optimization
-- [ ] Kepler and Nova native cost/AI analysis.
-- [ ] Redundant LLM call and retrieval detection.
-- [ ] Context and token consumption profiling.
-- [ ] Tenant-safe caching and deterministic deduplication candidates.
-- [ ] Cost calculation with documented pricing and unknown values.
-- [ ] Before-and-after benchmarks with quality preservation.
-Phase 3 — Security Intelligence and Co-Optimization
-- [ ] Sentinel native security analysis and evidence schema.
-- [ ] Dependency and secret analysis.
-- [ ] API, configuration, and scoped AI security checks.
-- [ ] Architecture-aware security, cost and performance risk correlation.
-- [ ] Bounded constrained candidate ranking.
-- [ ] Patch approval workflow and isolated candidate execution.
-- [ ] Apollo policy evaluation and GO/HOLD/NO-GO decisions.
-- [ ] Demonstrate a measurable improvement and a rejected unsafe or low-quality candidate.
-Phase 4 — Hardware-Aware Performance Intelligence
-- [ ] Helios CPU and GPU profiling.
-- [ ] PyTorch FX graph extraction and dependency analysis.
-- [ ] Native safe graph transformation passes.
-- [ ] Measured strategy selection and hardware-aware plan caching.
-- [ ] Output equivalence and workload quality validation.
-- [ ] Compare against eager and standard compilation baselines.
-- [ ] Benchmark search, compile, and cache-reuse overhead.
-Phase 5 — Intelligent Crew and Cross-Domain Execution
-- [ ] Vector and Nimbus first-party domain specialists.
-- [ ] Native task graph, dynamic crew selection, shared evidence and collaboration.
-- [ ] Bounded candidate search and early termination.
-- [ ] Durable worker scheduling, retries, and cancellation.
-- [ ] Net-savings accounting and cache invalidation.
-- [ ] Authorized cloud cost attribution and resource analysis.
-Phase 6 — Research and Evaluation
-- [ ] Reproducible benchmark applications and evaluation data.
-- [ ] Security precision, recall, and verified remediation evaluation.
-- [ ] Single-agent, deterministic baseline, and multi-agent comparison.
-- [ ] Architecture graph, dynamic crew and validation ablation studies.
-- [ ] Standard compiler and fixed-configuration comparison.
-- [ ] Measure net savings, quality, latency, memory, and analysis overhead.
-- [ ] Publish experimental results, unrewarding cases, and limitations.
-Phase 7 — Developer Ecosystem
-- [ ] Authenticated REST API, CLI improvements, and Python SDK.
-- [ ] GitHub integration with scoped repository access.
-- [ ] Reviewed pull request workflow and CI/CD evidence gates.
-- [ ] MCP server for coding assistant integration.
-- [ ] Developer documentation and published workload examples.
-Phase 8 — Mission Control
-- [ ] Technical dashboard and architecture graph visualization.
-- [ ] Live mission events and genuine execution progress.
-- [ ] Optional original astronaut-based Mission Mode.
-- [ ] Security, cost, performance and benchmark panels.
-- [ ] Budget tracking, approval controls and policy results.
-- [ ] AWS deployment with isolated worker infrastructure.
-Phase 9 — Beyond the Horizon
-- [ ] More first-party engineering domains and language support.
-- [ ] Distributed agent and workload execution when needed.
-- [ ] Continuous security, performance and cost verification.
-- [ ] Large-scale telemetry analytics when measured scale justifies Kafka/Spark.
-- [ ] Adaptive scheduling and optional reinforcement learning experiments.
-- [ ] Organization-level policies, collaboration, and enterprise workflows.
-Initial Development Scope
-The initial version of Endurance is intended to prioritize three interconnected engineering domains, with hardware-aware compute optimization following the first validated vertical slice:
-AI & Machine Learning
+## Native Architecture
+
+Endurance is explicitly not a plugin-based system.
+
+The platform will be developed from scratch as a unified engineering system with well-defined internal module boundaries.
+
+Its native components include:
+
+- Architecture discovery.
+- Mission orchestration.
+- Agent coordination.
+- Security intelligence.
+- LLM optimization.
+- Runtime profiling.
+- Computational graph optimization.
+- Cost intelligence.
+- Constrained candidate search.
+- Execution management.
+- Benchmarking.
+- Validation.
+- Evidence processing.
+- Policy evaluation.
+
+Endurance will not depend on:
+
+- External plugin loaders.
+- Dynamically downloaded third-party engineering agents.
+- Independent security or optimization projects as required components.
+- A public plugin SDK.
+- A marketplace of executable extensions.
+
+New engineering domains will be introduced through maintained source contributions to the core Endurance codebase.
+
+Internal subsystem contracts will provide modularity and maintainability without introducing a plugin ecosystem.
+
+Building from scratch does not mean reinventing established database engines, numerical runtimes, web frameworks, or infrastructure tools.
+
+The primary objective is to own and implement the fundamental analysis, orchestration, optimization, measurement, and verification logic.
+
+---
+
+## Minimum Viable Product
+
+The initial version of Endurance will prioritize a complete, measurable optimization workflow rather than attempting to implement every engineering domain simultaneously.
+
+### Initial Target
+
+One authorized Python/FastAPI application using:
+
+- An external LLM provider.
+- Retrieval-Augmented Generation or an AI agent workflow.
+- A database or vector store.
+- A representative evaluation dataset.
+- An automated test suite.
+
+### MVP Capabilities
+
+- Repository and architecture discovery.
+- Workload execution.
+- Baseline token usage measurement.
+- LLM request tracking.
+- Latency measurement.
+- Redundant request detection.
+- Native security analysis within a defined scope.
+- Cost attribution.
+- Optimization candidate generation.
+- Developer approval.
+- Isolated candidate execution.
+- Regression testing.
+- Output quality evaluation.
+- Before-and-after benchmark reporting.
+- Deterministic optimization decisions.
+
+### MVP Execution Flow
+
+```mermaid
+flowchart LR
+    A["Existing AI Application"] --> B["Baseline Profiling"]
+    B --> C["Security & Cost Analysis"]
+    C --> D["Optimization Candidate"]
+    D --> E["Developer Approval"]
+    E --> F["Isolated Execution"]
+    F --> G["Benchmark"]
+    G --> H["Validate"]
+    H --> I["Evidence-Backed Report"]
+```
+
+### MVP Success Criteria
+
+The MVP should demonstrate that:
+
+- The original application's workload can be reproduced.
+- Actual token usage, model calls, latency, and quality can be measured.
+- At least one optimization candidate produces a measurable improvement in an authorized benchmark.
+- The resulting improvements preserve configured correctness and security requirements.
+- A candidate that violates configured quality or security requirements is correctly rejected.
+- The system can calculate optimization overhead and projected net savings.
+- Developers can reproduce and inspect the results.
+- Unsupported or inconclusive optimization attempts are reported honestly.
+
+No specific percentage of cost savings or performance improvement is guaranteed.
+
+---
+
+## Development Roadmap
+
+All milestones below are planned.
+
+### Phase 0 — Define the First Reproducible Experiment
+
+- [ ] Select a representative AI-powered application.
+- [ ] Define the workload and evaluation dataset.
+- [ ] Establish correctness requirements.
+- [ ] Establish security acceptance policies.
+- [ ] Define latency and cost objectives.
+- [ ] Establish baseline metrics.
+- [ ] Define execution budgets.
+- [ ] Document the initial threat model.
+
+### Phase 1 — Mission Foundation
+
+- [ ] Core Python infrastructure.
+- [ ] FastAPI backend.
+- [ ] Mission lifecycle state machine.
+- [ ] Repository ingestion.
+- [ ] Atlas architecture discovery.
+- [ ] Shared architecture graph.
+- [ ] Shared evidence graph.
+- [ ] Standardized engineering findings.
+- [ ] Mission execution budgets.
+- [ ] Controlled workload execution.
+- [ ] Baseline benchmarking.
+- [ ] Initial command-line interface.
+
+### Phase 2 — LLM and Backend Cost Optimization
+
+- [ ] Kepler cost intelligence engine.
+- [ ] Nova AI optimization engine.
+- [ ] LLM request instrumentation.
+- [ ] Token consumption measurement.
+- [ ] Redundant LLM call detection.
+- [ ] Repeated retrieval detection.
+- [ ] Context deduplication.
+- [ ] Intelligent caching.
+- [ ] Model routing evaluation.
+- [ ] Cost attribution.
+- [ ] Output quality validation.
+- [ ] Before-and-after cost benchmarks.
+
+### Phase 3 — Security Intelligence and Co-Optimization
+
+- [ ] Sentinel security intelligence engine.
+- [ ] Native static security analysis.
+- [ ] Dependency vulnerability detection.
+- [ ] Secret detection.
+- [ ] Configuration analysis.
+- [ ] API security analysis.
+- [ ] Scoped AI security testing.
+- [ ] Architecture-aware risk correlation.
+- [ ] Security-constrained cost optimization.
+- [ ] Candidate ranking.
+- [ ] Patch remediation engine.
+- [ ] Developer approval workflows.
+- [ ] Automated regression testing.
+- [ ] Apollo deterministic policy engine.
+- [ ] GO / HOLD / NO-GO decisions.
+- [ ] Demonstrate verified measurable improvements.
+
+### Phase 4 — Hardware-Aware Performance Intelligence
+
+- [ ] Helios computational performance engine.
+- [ ] CPU runtime profiling.
+- [ ] GPU runtime profiling.
+- [ ] Memory utilization analysis.
+- [ ] Computational graph extraction.
+- [ ] Operator dependency analysis.
+- [ ] Native graph transformation passes.
+- [ ] Operator fusion experiments.
+- [ ] Dead-code elimination.
+- [ ] Hardware-aware strategy search.
+- [ ] Execution cost models.
+- [ ] Optimization plan caching.
+- [ ] Model output equivalence validation.
+- [ ] Compare against standard compiler baselines.
+- [ ] Publish reproducible inference benchmarks.
+
+### Phase 5 — Intelligent Crew and Cross-Domain Execution
+
+- [ ] Vector backend engineering specialist.
+- [ ] Nimbus cloud and DevOps specialist.
+- [ ] Dynamic crew selection.
+- [ ] Shared agent context.
+- [ ] Native collaborative task graph.
+- [ ] Cross-agent evidence sharing.
+- [ ] Multi-objective candidate evaluation.
+- [ ] Budget-aware agent scheduling.
+- [ ] Durable execution workers.
+- [ ] Failure recovery and cancellation.
+- [ ] Cloud resource cost analysis.
+- [ ] Optimization overhead accounting.
+- [ ] Net savings calculation.
+
+### Phase 6 — Research and Evaluation
+
+- [ ] Reproducible benchmark applications.
+- [ ] Security detection evaluation.
+- [ ] LLM cost optimization evaluation.
+- [ ] Hardware performance evaluation.
+- [ ] Single-agent baseline comparison.
+- [ ] Multi-agent baseline comparison.
+- [ ] Deterministic optimization baseline comparison.
+- [ ] Architecture graph ablation studies.
+- [ ] Dynamic crew selection evaluation.
+- [ ] Optimization plan caching evaluation.
+- [ ] Agent execution cost analysis.
+- [ ] Statistical benchmark analysis.
+- [ ] Technical research report.
+- [ ] Publish results and experimental limitations.
+
+### Phase 7 — Developer Ecosystem
+
+- [ ] Authenticated REST API.
+- [ ] Production-oriented CLI.
+- [ ] Python SDK.
+- [ ] MCP server.
+- [ ] GitHub repository integration.
+- [ ] Reviewable optimization pull requests.
+- [ ] CI/CD integration.
+- [ ] Performance regression gates.
+- [ ] Security and cost policy gates.
+- [ ] Developer documentation.
+- [ ] Published example workloads.
+
+### Phase 8 — Mission Control
+
+- [ ] Interactive engineering dashboard.
+- [ ] Real-time mission events.
+- [ ] Architecture graph visualization.
+- [ ] Computational graph visualization.
+- [ ] Security findings dashboard.
+- [ ] Cost optimization dashboard.
+- [ ] GPU and CPU performance dashboard.
+- [ ] Benchmark comparison reports.
+- [ ] Agent execution logs.
+- [ ] Developer approval controls.
+- [ ] Original animated astronaut agents.
+- [ ] Space-inspired mission visualization.
+- [ ] AWS deployment.
+
+### Phase 9 — Beyond the Horizon
+
+- [ ] Orbit data engineering capabilities.
+- [ ] Pixel frontend engineering capabilities.
+- [ ] Luna mobile engineering capabilities.
+- [ ] Chain blockchain engineering capabilities.
+- [ ] Additional programming language support.
+- [ ] Distributed workload optimization.
+- [ ] Large-scale telemetry processing.
+- [ ] Kafka and Spark integration where justified.
+- [ ] Predictive resource allocation.
+- [ ] Adaptive optimization strategy selection.
+- [ ] Reinforcement learning experiments.
+- [ ] Continuous security verification.
+- [ ] Continuous cost optimization.
+- [ ] Continuous performance optimization.
+- [ ] Organization-level engineering policies.
+- [ ] Team collaboration.
+- [ ] Enterprise-scale engineering workflows.
+
+---
+
+## Initial Development Scope
+
+The initial version of Endurance will prioritize interconnected engineering domains where security, performance, and cost optimization can be evaluated through measurable results.
+
+### AI and Machine Learning
+
 - LLM security.
 - Prompt injection.
 - Agent permissions.
 - Token consumption.
 - Model routing.
+- Retrieval optimization.
 - Inference cost optimization.
-Backend Engineering
+- Output quality evaluation.
+
+### Backend Engineering
+
 - API security.
 - Authentication and authorization.
 - Database security.
 - Query efficiency.
 - Caching.
 - Redundant computation.
-Cloud & DevOps
+- Application latency.
+
+### Compute and Performance Engineering
+
+- CPU profiling.
+- GPU profiling.
+- Memory analysis.
+- Computational graph optimization.
+- Hardware-aware execution.
+- Inference benchmarking.
+
+### Cloud and DevOps
+
 - AWS infrastructure.
 - IAM permissions.
 - Container security.
 - Infrastructure configurations.
 - Cloud cost estimation.
-- Resource allocation.
-These domains provide a foundation for evaluating cross-domain security, performance, and cost optimization before expanding into additional technology stacks. The underlying first-party module contracts are designed for maintainability rather than a plugin ecosystem.
+- Resource utilization.
 
-Initial deployment is local-first. The first application target will not require Spark, Kafka, a GPU cluster, or every astronaut agent. Those additions follow demonstrated need.
-Engineering Principles
+The first validated vertical slice will focus on an LLM-powered backend application.
+
+Hardware-aware computational optimization and distributed execution will follow once the core measurement and validation pipeline is established.
+
+---
+
+## Engineering Principles
+
 - Evidence over assumptions.
 - Security as a mandatory constraint.
-- Measured savings over unsupported estimates.
+- Measured improvements over unsupported estimates.
 - Architecture-aware intelligence over isolated scanning.
 - Collaborative reasoning over independent reports.
 - Verified remediation over untested AI-generated fixes.
 - Deterministic policies over subjective AI judgments.
+- Native engineering components over plugin aggregation.
+- Hardware-aware optimization.
+- Reproducible experiments.
+- Explicit correctness and quality requirements.
 - Least-privilege access.
 - Secure and isolated execution.
 - Human approval for sensitive operations.
-- Reproducible experiments and transparent limitations.
-- Reviewed source contributions and maintainable native components.
-- Reproducibility and honest reporting of negative, inconclusive, or unsupported results.
+- Transparent experimental limitations.
+- Maintainable software architecture.
+- Minimal unnecessary infrastructure complexity.
+- Report negative and inconclusive experimental results.
 - Optimize the cost of optimization itself.
-Long-Term Vision
-Endurance aims to establish a unified security, performance, and cost optimization platform where developers can contribute maintained first-party engineering features across technology stacks.
 
-The long-term vision is to provide every developer with an intelligent engineering crew capable of understanding their software architecture, identifying security and financial risks, proposing improvements, and verifying the resulting changes.
+---
 
-Whether a developer is building an AI application, deploying cloud infrastructure, designing a distributed data pipeline, developing a mobile application, or implementing a blockchain protocol, Endurance aims to provide a unified engineering intelligence layer.
+## Long-Term Vision
 
-The objective is to make secure, performant, and cost-efficient software development accessible regardless of a developer's primary specialization.
-Getting Started
-Endurance is currently at the proposed architecture and early implementation stage. Installation instructions, runnable commands, sample applications, and verified benchmark datasets will be published as the initial vertical slice becomes available. The CLI, API, SDK and configuration examples above are intended interface designs, not working release documentation.
+Endurance aims to establish a unified engineering intelligence platform capable of securing, optimizing, and validating software systems across technology stacks.
 
-The first useful milestone is a reproducible baseline-versus-candidate experiment with a genuine verified improvement, a rejected candidate, and documented costs. No public availability, performance result, or production-readiness guarantee is asserted.
-Contributing
+The long-term vision is to provide every developer with an intelligent engineering crew capable of:
+
+- Understanding software architecture.
+- Identifying security and financial risks.
+- Detecting computational inefficiencies.
+- Evaluating optimization trade-offs.
+- Generating actionable improvements.
+- Executing reproducible experiments.
+- Verifying resulting changes.
+- Continuously learning from measured engineering outcomes.
+
+Whether a developer is building an AI application, deploying cloud infrastructure, designing a distributed data pipeline, implementing a machine learning system, developing a mobile application, or creating a blockchain protocol, Endurance aims to provide a unified engineering intelligence layer.
+
+The ultimate objective is to transform functional software systems into secure, efficient, reliable, and cost-effective systems through measurable engineering optimization.
+
+---
+
+## Research and Engineering Areas
+
+Endurance explores the intersection of:
+
+- Artificial Intelligence.
+- Generative AI.
+- Machine Learning Systems.
+- Agentic AI.
+- Multi-Agent Systems.
+- Compiler Optimization.
+- Computational Graph Analysis.
+- Algorithms and Optimization.
+- Cybersecurity.
+- Application Security.
+- Distributed Systems.
+- Cloud Computing.
+- Big Data Analytics.
+- Data Engineering.
+- Software Engineering.
+- Backend Engineering.
+- DevOps.
+- Site Reliability Engineering.
+- Performance Engineering.
+- Financial Operations and Cost Optimization.
+
+---
+
+## Getting Started
+
+Endurance is currently in its architectural design and early development phase.
+
+Installation instructions, runnable commands, benchmark datasets, and developer documentation will be published as the core implementation becomes available.
+
+The first major milestone is a reproducible baseline-versus-candidate experiment demonstrating a verified engineering improvement.
+
+---
+
+## Contributing
+
 Endurance welcomes collaboration from developers interested in:
+
 - Artificial Intelligence and Machine Learning.
 - Agentic AI and multi-agent systems.
 - Cybersecurity.
@@ -965,27 +2379,45 @@ Endurance welcomes collaboration from developers interested in:
 - Cloud computing and FinOps.
 - Backend and distributed systems.
 - Data engineering.
+- Compiler optimization.
+- GPU and performance engineering.
 - Optimization algorithms.
 - Software architecture.
 - Developer tools.
 - Benchmarking and research.
 - Frontend engineering and animations.
 - Open-source development.
+
+Contributions will be introduced through reviewed source changes, documented engineering interfaces, automated tests, and reproducible evaluation.
+
 Every engineer brings a different specialization to the mission.
-License
+
+---
+
+## License
+
 To be determined.
 
 Endurance is intended for open-source release once an appropriate license is selected.
-Inspiration
-Endurance draws inspiration from space exploration, aerospace preflight verification, and the collaborative mission philosophy portrayed in Interstellar.
+
+---
+
+## Inspiration
+
+Endurance draws inspiration from space exploration, aerospace preflight verification, and the collaborative mission philosophy portrayed in *Interstellar*.
 
 The astronaut crew represents the idea that complex engineering problems require collaboration across multiple disciplines.
 
 Endurance is an independent software engineering project and is not affiliated with the film or its creators.
-E N D U R A N C E
-One Crew. Every Stack. Measure. Optimize. Verify.
-Secure your systems. Optimize your resources. Launch with confidence.
 
-No Developer Launches Alone.
+---
+
+# E N D U R A N C E
+
+### One Crew. Every Stack. Measure. Optimize. Verify.
+
+**Secure your systems. Optimize your resources. Launch with confidence.**
+
+**No Developer Launches Alone.**
 
 🚀
